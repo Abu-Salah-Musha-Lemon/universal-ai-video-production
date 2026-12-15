@@ -5,7 +5,7 @@ compatibility: Designed for Agent Skills-compatible AI tools with filesystem acc
 license: MIT
 metadata:
   author: "Abu Salah Musha Lemon"
-  version: "1.0.0"
+  version: "1.0.1"
   release: "2026-12-15"
 ---
 

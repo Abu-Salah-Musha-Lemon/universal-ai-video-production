@@ -1,4 +1,4 @@
-name: Build skill release asset
+name: Build skill and plugin release assets
 
 on:
   push:
@@ -24,7 +24,14 @@ jobs:
           python -m unittest discover -s tests -v
       - name: Build standalone skill ZIP
         run: python scripts/build_skill_zip.py
-      - name: Create GitHub release and attach skill ZIP
+      - name: Build portable plugin ZIP
+        run: python scripts/build_plugin_zip.py
+      - name: Create GitHub release and attach skill and plugin ZIPs
         env:
           GH_TOKEN: ${{ github.token }}
-        run: gh release create "${GITHUB_REF_NAME}" dist/universal-ai-video-production-1.0.0.zip --generate-notes
+        run: |
+          VERSION="$(cat VERSION)"
+          gh release create "${GITHUB_REF_NAME}" \
+            "dist/universal-ai-video-production-skill-${VERSION}.zip" \
+            "dist/universal-ai-video-production-plugin-${VERSION}.zip" \
+            --generate-notes

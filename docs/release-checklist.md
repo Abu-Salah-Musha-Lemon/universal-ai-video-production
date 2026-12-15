@@ -1,6 +1,6 @@
 # Public release checklist
 
-Complete this before changing the GitHub repository from private to public or publishing a public release.
+Complete this before publishing a public release or distributing an updated plugin package.
 
 ## Ownership and licensing
 
@@ -16,8 +16,11 @@ Complete this before changing the GitHub repository from private to public or pu
 - [ ] Run `python -m unittest discover -s tests -v`.
 - [ ] Confirm CI passes on GitHub.
 - [ ] Check README links and installation instructions.
+- [ ] Validate root `plugin.json` against the portable Agent Plugins schema.
+- [ ] Build and inspect both standalone Skill and portable Plugin ZIPs.
+- [ ] Confirm `.agents/plugins/marketplace.json` points to the intended repository/ref.
 - [ ] Check that no API keys, `.env` files, private user media, or client data are committed.
-- [ ] Check author and version metadata: Abu Salah Musha Lemon / 1.0.0.
+- [ ] Check author and version metadata: Abu Salah Musha Lemon / 1.0.1.
 
 ## Reviewer acceptance
 
@@ -27,11 +30,11 @@ Complete this before changing the GitHub repository from private to public or pu
 
 ## Publish
 
-1. Create a GitHub repository named `universal-ai-video-production` (or another available name).
-2. Upload the extracted repository folder, including hidden `.github/` and `.claude-plugin/` directories.
-3. Confirm the default branch contains the README and skill folder.
+1. Update the existing `Abu-Salah-Musha-Lemon/universal-ai-video-production` repository with the reviewed files.
+2. Preserve hidden folders, including `.github/`, `.claude-plugin/`, and `.agents/`.
+3. Confirm the `main` branch contains root `plugin.json`, `skills/`, and the marketplace catalog.
 4. Wait for the GitHub Actions validation workflow to pass.
-5. Create and push the tag `v1.0.0` after reviewer approval.
-6. The release workflow builds and attaches the standalone Agent Skill ZIP.
+5. After reviewer approval, create and push the tag `v1.0.1`.
+6. The release workflow builds and attaches both the standalone Agent Skill ZIP and portable Agent Plugin ZIP.
 
 **Important:** If rights to the Bengali reference board or source material cannot be confirmed, do not publish those files publicly. Remove or replace them with original material and update the notices before release.

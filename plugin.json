@@ -1,0 +1,41 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "universal-ai-video-production",
+  "version": "1.0.1",
+  "description": "Plan, create, edit, render, review, and quality-check professional videos across genres using scripts, voiceovers, footage, motion graphics, captions, and available AI or code-based tools.",
+  "author": {
+    "name": "Abu Salah Musha Lemon",
+    "url": "https://github.com/Abu-Salah-Musha-Lemon"
+  },
+  "homepage": "https://github.com/Abu-Salah-Musha-Lemon/universal-ai-video-production",
+  "repository": "https://github.com/Abu-Salah-Musha-Lemon/universal-ai-video-production",
+  "license": "MIT",
+  "keywords": [
+    "video-production",
+    "video-editing",
+    "motion-graphics",
+    "storyboarding",
+    "voiceover",
+    "captions",
+    "bengali",
+    "remotion",
+    "ffmpeg"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Universal AI Video Production",
+        "shortDescription": "Create and review professional videos across genres.",
+        "longDescription": "A skills-only video production plugin for planning, editing, rendering, and reviewing videos from briefs, scripts, voiceovers, footage, and reference media. It guides the AI through storyboarding, motion graphics, audio, captions, rights checks, and final quality assurance. Actual rendering depends on tools available in the host environment.",
+        "developerName": "Abu Salah Musha Lemon",
+        "category": "Productivity",
+        "websiteURL": "https://github.com/Abu-Salah-Musha-Lemon/universal-ai-video-production",
+        "defaultPrompt": [
+          "Use Universal AI Video Production to create a complete professional video from my approved script and final voiceover.",
+          "Review my uploaded video and provide a time-coded visual, audio, subtitle, and technical QA report."
+        ],
+        "brandColor": "#0B1726"
+      }
+    }
+  }
+}
