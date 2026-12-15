@@ -1,0 +1,380 @@
+{
+  "name": "Universal AI Video Production",
+  "author": "Abu Salah Musha Lemon",
+  "version": "1.0.0",
+  "release_date": "2026-12-15",
+  "skill_path": "skills/universal-ai-video-production",
+  "source_archives": [
+    {
+      "file": "Bangla tech explainer editing-v1.zip",
+      "role": "Optional Bengali tech-explainer style preset and reference board; source licence requires maintainer confirmation."
+    },
+    {
+      "file": "skills-main.zip",
+      "role": "Remotion Agent Skills 4.0.550 informed the adapter; upstream source text is not redistributed."
+    },
+    {
+      "file": "video.zip",
+      "role": "General AI/video-production concepts adapted with MIT attribution."
+    }
+  ],
+  "sample_video_review": "skills/universal-ai-video-production/references/sample-video-review.md",
+  "file_count": 71,
+  "files": [
+    {
+      "path": ".claude-plugin/plugin.json",
+      "size": 264,
+      "sha256": "613322f98bba54b7c74883f015877e79521e1f9d9d18bdc7d0e43b0b60c8692b"
+    },
+    {
+      "path": ".editorconfig",
+      "size": 180,
+      "sha256": "48bf56a6cd915c2528f22f05c6a709d296abaaef8664ec4bd641f134f4561f81"
+    },
+    {
+      "path": ".gitattributes",
+      "size": 112,
+      "sha256": "3e06a996d55ea8a83f1ed0326d5110e6b386e11affe1939cc48c113dbbf4aa90"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/bug_report.md",
+      "size": 360,
+      "sha256": "0cfc5c439d619e3f5b8974ab542ab12e44e919290db7d5cf29c55ab882cf975d"
+    },
+    {
+      "path": ".github/ISSUE_TEMPLATE/feature_request.md",
+      "size": 279,
+      "sha256": "e3a4caf5aedba67085ec3e9b9afd3b8b1212c44cfcc167300496513041017dd7"
+    },
+    {
+      "path": ".github/PULL_REQUEST_TEMPLATE.md",
+      "size": 349,
+      "sha256": "1f14ef265b85b1d9dffbd725656ac5371866c4041d795ae1926fb6c089edd361"
+    },
+    {
+      "path": ".github/workflows/ci.yml",
+      "size": 741,
+      "sha256": "26d62d16303bd353d28c9543379887796e99fc802f5ff1097bb37f486063faec"
+    },
+    {
+      "path": ".github/workflows/release.yml",
+      "size": 797,
+      "sha256": "8ce00d014dacaafa1199888e0beae9536c5a3e7f3156a40a35dac90da1ca87cf"
+    },
+    {
+      "path": ".gitignore",
+      "size": 320,
+      "sha256": "47ecb0ffc414bce2999919466fd6b0755dba2c593a721d91a5d0be07e09dad3b"
+    },
+    {
+      "path": "AUTHORS.md",
+      "size": 248,
+      "sha256": "ec9e2e4809613d092922fdf6104be712d075fba7c786bf48d6e9dbae59f89a46"
+    },
+    {
+      "path": "CHANGELOG.md",
+      "size": 1142,
+      "sha256": "dc735c1c520455b572949b3ad004d97ad9c1ff94f103983c1f0bc0c8f8dd0d90"
+    },
+    {
+      "path": "CITATION.cff",
+      "size": 287,
+      "sha256": "223e9ff6c580347c237af435d8b17eb669ea9cc29da47e8442f5c2230f286694"
+    },
+    {
+      "path": "CODE_OF_CONDUCT.md",
+      "size": 870,
+      "sha256": "2a43c735f1ef97f28bc9a5e70b7c5ed87f78c94122174c430889cec6eb95531a"
+    },
+    {
+      "path": "CONTRIBUTING.md",
+      "size": 1370,
+      "sha256": "3a6be68d6a2ca66b1d9c9eee6b8c1afd2b65fa78ca58e460204be1733957a718"
+    },
+    {
+      "path": "INSTALL.md",
+      "size": 3172,
+      "sha256": "3237dd5ab2a9349c6824b2b5e040499f3ba8c8164e68c27d5112bb021b80af4b"
+    },
+    {
+      "path": "LICENSE",
+      "size": 1287,
+      "sha256": "8a9dd32f2904ac6fbc417ddc7c5174b5353b9bd35773c00b27f2790881559dfc"
+    },
+    {
+      "path": "NOTICE.md",
+      "size": 777,
+      "sha256": "0130cbb967152ebcde11eca408d64037ba2c58eec9e42038ab0c0ebb88ac50f0"
+    },
+    {
+      "path": "README.md",
+      "size": 7626,
+      "sha256": "9bb3d3daeb0b412b554474261e527cd9d7efba7842d5174b309177bf902ad089"
+    },
+    {
+      "path": "SECURITY.md",
+      "size": 764,
+      "sha256": "e05fcd15731bfb1c5045c3932ec22cd891c8337928b7e7fcb05b344ef170be43"
+    },
+    {
+      "path": "SOURCE-MAPPING.md",
+      "size": 1395,
+      "sha256": "2b4e33080f03fa83d4c2e78b08aad4339e47320dfd11a012d33237e309185a15"
+    },
+    {
+      "path": "SUPPORT.md",
+      "size": 602,
+      "sha256": "ceb785c0b9ab3845423ac1dbf92145a2f4a22a6a2c7d077a31e1272a37d49265"
+    },
+    {
+      "path": "TESTING.md",
+      "size": 2678,
+      "sha256": "ec5a4bac1e08f0fe300b762387537fc0b9d6fee91c9a940bbdc27a02c9ecb15d"
+    },
+    {
+      "path": "THIRD_PARTY_NOTICES.md",
+      "size": 3005,
+      "sha256": "57210d14f41bfbe6a23f5b984d0e4016e02cd16d43dd4bd9685195be28ae208c"
+    },
+    {
+      "path": "UPSTREAMS.md",
+      "size": 899,
+      "sha256": "710a2835dea59b7e979c0da9af11fef32ba3c3e77706095e6ac49c91b2931adb"
+    },
+    {
+      "path": "VERSION",
+      "size": 6,
+      "sha256": "59854984853104df5c353e2f681a15fc7924742f9a2e468c29af248dce45ce03"
+    },
+    {
+      "path": "docs/github-publish-guide.md",
+      "size": 1932,
+      "sha256": "7b553f646049748786767e033029a25e873b803ff2250dfce5e105111909e1e4"
+    },
+    {
+      "path": "docs/release-checklist.md",
+      "size": 2024,
+      "sha256": "91f3ac5f3511d59a089d6d2f3ffb1ae479f2acd53d14b322ff0cbcf2b114f704"
+    },
+    {
+      "path": "docs/reviewer-checklist.md",
+      "size": 3556,
+      "sha256": "16bbd83a5ba0323e7e31e2a049d2d2cdb4ac5a5506a087a6c2f3f0ae79e47226"
+    },
+    {
+      "path": "docs/reviewer-feedback-template.md",
+      "size": 1047,
+      "sha256": "7321c1aea0cf15cb031a14257ccdbb155e8fd1a3e5d07ef4dc584974c7dff513"
+    },
+    {
+      "path": "scripts/build_skill_zip.py",
+      "size": 796,
+      "sha256": "91299a04483c6f14788bdaddbe3d2c9c9074293c908c1dbfbb602ab4f8d6bdfd"
+    },
+    {
+      "path": "scripts/validate_repository.py",
+      "size": 4659,
+      "sha256": "ba3a580664c22e5366b5cac36ae91c2fbb5a28f397a4fcbf27ac781eecac46de"
+    },
+    {
+      "path": "skills/universal-ai-video-production/LICENSES/marketingskills-MIT.txt",
+      "size": 1069,
+      "sha256": "b70d71e24e40fce5da8f4b6f9cd862096a048e433db7f3c8cac5e348e6d34591"
+    },
+    {
+      "path": "skills/universal-ai-video-production/NOTICE.md",
+      "size": 400,
+      "sha256": "f573ae785b462e7ac510f22b582a557c2148efb0c806f811cb22bf335b319b40"
+    },
+    {
+      "path": "skills/universal-ai-video-production/SKILL.md",
+      "size": 15891,
+      "sha256": "e48fa2ab2433bbda2232dcbc5e4fb8acf7e5a342e5560beadb3a7f61f0cad778"
+    },
+    {
+      "path": "skills/universal-ai-video-production/agents/openai.yaml",
+      "size": 417,
+      "sha256": "2177b3c6a23f2d12a08408b0c13fcb36dd1b7063ecbedd885478337a1a3350dc"
+    },
+    {
+      "path": "skills/universal-ai-video-production/assets/bangla-tech-explainer-reference-board.jpg",
+      "size": 214773,
+      "sha256": "3d24325458ea37b340a2a404994fdf5b4652c37a12059cf487bad5f0029ccdcd"
+    },
+    {
+      "path": "skills/universal-ai-video-production/assets/skill-icon.svg",
+      "size": 529,
+      "sha256": "2e8553ff02163504197d98d53e2b0e3e2c83922fb24be29f2d01d91ca73f1388"
+    },
+    {
+      "path": "skills/universal-ai-video-production/evals/README.md",
+      "size": 481,
+      "sha256": "67b1b13d8113545ff79619018bcdd63fa43065c4f8d1d450c1bdeb4683ed516e"
+    },
+    {
+      "path": "skills/universal-ai-video-production/evals/evals.json",
+      "size": 6242,
+      "sha256": "a5b5585ed91345295620f337e9e3e5c764316961768209c5fa4bd3f6c998bc0c"
+    },
+    {
+      "path": "skills/universal-ai-video-production/references/ai-video-assets.md",
+      "size": 2544,
+      "sha256": "b7591c81ef696cb7bab64e18a33201b59e3f901b7ed9e047ff9e1ef4bb6f7508"
+    },
+    {
+      "path": "skills/universal-ai-video-production/references/audio-engineering.md",
+      "size": 2145,
+      "sha256": "9e859b6b409df345bf66e65b07d31c3f91886749e1fcea2b8ab004b479f9c280"
+    },
+    {
+      "path": "skills/universal-ai-video-production/references/bengali-typography.md",
+      "size": 2641,
+      "sha256": "ef16c8661ed132a421d932b7af51e6f5e081d5dd272596ae6219c447c2caaa70"
+    },
+    {
+      "path": "skills/universal-ai-video-production/references/captions-accessibility.md",
+      "size": 1100,
+      "sha256": "dd99f8b4a884a19a0f88da1b9cae09306839201422e37ef6c1158aefc8e44868"
+    },
+    {
+      "path": "skills/universal-ai-video-production/references/design-system.md",
+      "size": 2904,
+      "sha256": "61f1b16d9e70fcd03e38a6e47412e91179782ae1edc146eeb098df0b515ae96d"
+    },
+    {
+      "path": "skills/universal-ai-video-production/references/frame-by-frame-qa.md",
+      "size": 2750,
+      "sha256": "97da5efa6ee9fd4c58de86730a54763cb399475eb4e93c3e150af6f27d89a26f"
+    },
+    {
+      "path": "skills/universal-ai-video-production/references/genre-playbooks.md",
+      "size": 3385,
+      "sha256": "981b8a46a29de0db21099c12fe142edfc4f43010888aa3bfcc672191d869af7f"
+    },
+    {
+      "path": "skills/universal-ai-video-production/references/hyperframes-adapter.md",
+      "size": 1805,
+      "sha256": "742435bc195f0d388d237d1c7e4402022e03557dd7d92584e45f68a07d2e7c12"
+    },
+    {
+      "path": "skills/universal-ai-video-production/references/motion-graphics.md",
+      "size": 2352,
+      "sha256": "be5335c3b5677e48d915a251270aaa8c83992d474c9229cd190e140b39553e4c"
+    },
+    {
+      "path": "skills/universal-ai-video-production/references/observed-style.md",
+      "size": 9021,
+      "sha256": "8f04ecf4d6fdc779490f67298af9ba70936e96fec1e44031ddaecd11de91c66f"
+    },
+    {
+      "path": "skills/universal-ai-video-production/references/platform-delivery.md",
+      "size": 1788,
+      "sha256": "93ea903ec20c2dc19b8a27f36e8382d42b85d39778273ea2e0dfa01cf30d968c"
+    },
+    {
+      "path": "skills/universal-ai-video-production/references/production-pipeline.md",
+      "size": 3264,
+      "sha256": "82e959ee69bb3ac30bb3cb9508bb4194238805374df25c56582dbce6f3395a54"
+    },
+    {
+      "path": "skills/universal-ai-video-production/references/reference-board.jpg",
+      "size": 214773,
+      "sha256": "3d24325458ea37b340a2a404994fdf5b4652c37a12059cf487bad5f0029ccdcd"
+    },
+    {
+      "path": "skills/universal-ai-video-production/references/reference-video-analysis.md",
+      "size": 1821,
+      "sha256": "ae6b3f888168e6c281daa0dcc54d170c222e3da4bbe6e64bc9f142c090d9abb5"
+    },
+    {
+      "path": "skills/universal-ai-video-production/references/remotion-adapter.md",
+      "size": 2979,
+      "sha256": "0e2aca7826312fa6b5eb51001e9724162764ff71eeab94c4eac1b6234f52490f"
+    },
+    {
+      "path": "skills/universal-ai-video-production/references/repurposing-and-batch-workflows.md",
+      "size": 1956,
+      "sha256": "875d1f19a8ba53d51c3920a99ef46c2e2b4db558d24d5ac02e4ee1a34eec189f"
+    },
+    {
+      "path": "skills/universal-ai-video-production/references/rights-safety.md",
+      "size": 1384,
+      "sha256": "65b451d9dc35c46ceac17f5e1acc5327a68a5386b683e131bfe2d521d231a5df"
+    },
+    {
+      "path": "skills/universal-ai-video-production/references/sample-video-review.md",
+      "size": 5396,
+      "sha256": "dbbe1792434d46030d8a067fbef391a1e7193e5f79c9c4eb028157b715729a3a"
+    },
+    {
+      "path": "skills/universal-ai-video-production/references/screen-recording-product-demo.md",
+      "size": 2391,
+      "sha256": "4b93986a231e639d04fdff8d91b886f323842dcbaa206ea52268ec990bc6e5ee"
+    },
+    {
+      "path": "skills/universal-ai-video-production/references/script-audio-workflow.md",
+      "size": 3106,
+      "sha256": "13040a02b33504de9d8497edface4c60dd3787dffdf791c17faa7485b08a71c5"
+    },
+    {
+      "path": "skills/universal-ai-video-production/references/voiceover-and-avatar.md",
+      "size": 2185,
+      "sha256": "9a5da6fec03bc31f60c84e93260e5a3a86d4d2c88c9486adcaa1d3b447a940d3"
+    },
+    {
+      "path": "skills/universal-ai-video-production/scripts/media_qa.py",
+      "size": 5416,
+      "sha256": "d9a77aeffd73015fdeb39f60dbe7e12b150398cd1a6127dbde27fb408eba64b6"
+    },
+    {
+      "path": "skills/universal-ai-video-production/scripts/validate_skill.py",
+      "size": 2987,
+      "sha256": "a6cea4d3426978790a72a3533006833e1bc32ff4fc15fedefc0bb48c794f16eb"
+    },
+    {
+      "path": "skills/universal-ai-video-production/templates/asset-register.csv",
+      "size": 143,
+      "sha256": "5e51ada5937b634e8144155e5b66e6ab7e02c51a4bbffe01f95117ee2959293a"
+    },
+    {
+      "path": "skills/universal-ai-video-production/templates/captions-template.srt",
+      "size": 65,
+      "sha256": "8791b93f51939ed7a0806c77992975444c7f01cf8b889d52a1e8503aaeaac785"
+    },
+    {
+      "path": "skills/universal-ai-video-production/templates/claim-verification.csv",
+      "size": 125,
+      "sha256": "c6d72042dff6c95f8f0e60ecccecec91872e8b4d9f5cf6fe7a0b6f40960c83bd"
+    },
+    {
+      "path": "skills/universal-ai-video-production/templates/creative-brief.md",
+      "size": 538,
+      "sha256": "bad7e9138972310a21f6c18db207f37256578aa25df6952c2c02de87a41fb625"
+    },
+    {
+      "path": "skills/universal-ai-video-production/templates/delivery-qa.md",
+      "size": 1612,
+      "sha256": "00cfc3a4eb1bd75e32433e98e7f94fda20f8e7aea7abc44aee43d3cc26d5edf9"
+    },
+    {
+      "path": "skills/universal-ai-video-production/templates/edit-decision-list.csv",
+      "size": 125,
+      "sha256": "c48d0b3a5d43712f2c848a88b01d54c8e47858da77a1a2471b18f58a752a8324"
+    },
+    {
+      "path": "skills/universal-ai-video-production/templates/project-readme.md",
+      "size": 640,
+      "sha256": "810658a9eb24cbe0a5efffaf3a2e5b147700023b96c569c22a970bc4d1df0640"
+    },
+    {
+      "path": "skills/universal-ai-video-production/templates/storyboard.csv",
+      "size": 165,
+      "sha256": "4de8e5590790537a753f4e5742e8c5c18618bd5320a30d88680674fef639ebd6"
+    },
+    {
+      "path": "tests/test_repository.py",
+      "size": 3176,
+      "sha256": "29acb0632be3a2b9f5adc5927e31e5b8580c8ca27353f79fd10cd19085083be6"
+    }
+  ]
+}

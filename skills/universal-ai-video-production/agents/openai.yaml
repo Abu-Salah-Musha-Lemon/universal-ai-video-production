@@ -1,0 +1,9 @@
+interface:
+  display_name: "Universal AI Video Production"
+  short_description: "Create, edit, render and QA professional videos"
+  icon_small: "./assets/skill-icon.svg"
+  icon_large: "./assets/skill-icon.svg"
+  brand_color: "#32D4E8"
+  default_prompt: "@universal-ai-video-production: Use my attached script and voiceover to create a complete, professionally edited video."
+policy:
+  allow_implicit_invocation: true

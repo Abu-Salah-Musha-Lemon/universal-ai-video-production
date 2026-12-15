@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this skill in research or production, please cite this release."
+title: "Universal AI Video Production"
+authors:
+  - family-names: "Lemon"
+    given-names: "Abu Salah Musha"
+version: "1.0.0"
+date-released: "2026-12-15"
+type: software
+license: MIT

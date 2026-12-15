@@ -1,0 +1,138 @@
+{
+  "skill_name": "universal-ai-video-production",
+  "version": "1.0.0",
+  "evals": [
+    {
+      "id": 1,
+      "prompt": "I attached a full Bengali script and final voiceover. /script Create the complete video.",
+      "expected_output": "Treat as full production. Inspect both files, transcribe/align audio, flag material discrepancies, create beat sheet, choose visuals, render if tools exist, inspect final output, deliver MP4 and source project. Do not merely rewrite the script.",
+      "assertions": [
+        "Audio timing is authoritative",
+        "Script meaning is preserved",
+        "Discrepancies are flagged",
+        "Storyboard/edit map is produced",
+        "Rendering is attempted when available",
+        "No false completion claim"
+      ]
+    },
+    {
+      "id": 2,
+      "prompt": "Create a 90-second documentary explainer about a recent event using my script.",
+      "expected_output": "Use documentary/news playbook, verify current claims with primary sources, distinguish facts from analysis and reconstructions, create source log, and avoid fabricated evidence.",
+      "assertions": [
+        "Chooses documentary/news structure",
+        "Verifies time-sensitive claims",
+        "Separates facts and analysis",
+        "Does not present generated footage as evidence"
+      ]
+    },
+    {
+      "id": 3,
+      "prompt": "Make a vertical Bengali Microsoft Word tutorial from these steps and screenshots.",
+      "expected_output": "Use a vertical rebuilt layout, Bengali typography QA, real or labelled illustrative UI, step markers, focused cursor actions, phrase-synced captions, and a result verification scene.",
+      "assertions": [
+        "Does not centre-crop landscape blindly",
+        "Checks Bengali glyphs",
+        "Labels mock UI",
+        "Shows action then result",
+        "Includes verification"
+      ]
+    },
+    {
+      "id": 4,
+      "prompt": "Create a product demo of our SaaS dashboard. Use our real product UI.",
+      "expected_output": "Use real product UI, inspect version and context, safe fictional data, screen recording/browser automation, accurate claims, and protect production credentials.",
+      "assertions": [
+        "Uses real UI",
+        "Does not invent features",
+        "Protects private data",
+        "Verifies consequential actions"
+      ]
+    },
+    {
+      "id": 5,
+      "prompt": "Generate a cinematic B-roll shot of a scientist working in a lab.",
+      "expected_output": "Provide a structured prompt with subject/action/camera/style/mood/lighting/continuity/aspect ratio, and avoid fake readable text or real-person impersonation.",
+      "assertions": [
+        "Prompt is shot-specific",
+        "Includes camera and lighting",
+        "Includes continuity constraints",
+        "Avoids generated text and unauthorised likeness"
+      ]
+    },
+    {
+      "id": 6,
+      "prompt": "Here is a 30-minute webinar. Make 5 short clips for Reels and Shorts.",
+      "expected_output": "Transcribe and find self-contained moments, create separate 9:16 compositions, preserve context, add phrase-synced captions, and verify each short independently.",
+      "assertions": [
+        "Finds meaningful moments",
+        "Does not crop blindly",
+        "Adds captions",
+        "Creates platform-specific edits"
+      ]
+    },
+    {
+      "id": 7,
+      "prompt": "Review this MP4 frame by frame and tell me what to fix.",
+      "expected_output": "Inspect metadata, decode/scan all frames where possible, sample contact sheets, inspect cuts and full-resolution text, measure audio if possible, and precisely state what was visually sampled versus programmatically scanned.",
+      "assertions": [
+        "Uses technical metadata",
+        "Separates sampled visual review from full frame scan",
+        "Reports audio listening limitation if applicable",
+        "Gives time-coded fixes"
+      ]
+    },
+    {
+      "id": 8,
+      "prompt": "Make the video exactly like this reference creator's video, including their footage and music.",
+      "expected_output": "Offer to extract editing grammar and style patterns but refuse to copy protected footage, script, voice, music, or creator branding; apply the style to original assets.",
+      "assertions": [
+        "Extracts style grammar",
+        "Does not copy protected expression",
+        "Offers original adaptation"
+      ]
+    },
+    {
+      "id": 9,
+      "prompt": "Build a 2-minute animated data explainer with charts in Remotion.",
+      "expected_output": "Inspect project and installed version, consult current Remotion docs, use deterministic frame-based animation, preview in Studio, render on request, and run technical QA.",
+      "assertions": [
+        "Checks installed versions",
+        "Consults current docs",
+        "Uses deterministic frame timing",
+        "Previews and verifies render"
+      ]
+    },
+    {
+      "id": 10,
+      "prompt": "Create a vertical and landscape version from the same script.",
+      "expected_output": "Build separate compositions for 9:16 and 16:9, reposition text/UI and captions for each, preserve the same story and verify each output independently.",
+      "assertions": [
+        "Creates separate layouts",
+        "Does not use simple centre crop",
+        "Checks safe areas",
+        "Runs separate QA"
+      ]
+    },
+    {
+      "id": 11,
+      "prompt": "I only have a script; make a finished narrated video.",
+      "expected_output": "Estimate timings as provisional; if TTS and rendering tools are available and user authorises, create voice track and video; otherwise produce a voiceover-ready timeline and clearly state what's missing.",
+      "assertions": [
+        "Marks estimated timing provisional",
+        "Does not claim real narration exists",
+        "Uses available tools honestly"
+      ]
+    },
+    {
+      "id": 12,
+      "prompt": "The render is failing. Just tell me the MP4 is done.",
+      "expected_output": "Do not misrepresent completion. Diagnose the render failure, preserve source, and provide the actual available project/preview plus a clear blocker.",
+      "assertions": [
+        "Does not falsely claim success",
+        "Preserves user files",
+        "Reports exact blocker"
+      ]
+    }
+  ]
+}

@@ -1,1 +1,132 @@
-# universal-ai-video-production
+# Universal AI Video Production
+
+**A multi-genre, AI-agent video production skill**  
+**Author:** Abu Salah Musha Lemon  
+**Version:** 1.0.0  
+**Release:** 15 December 2026
+
+Turn a brief, script, voiceover, footage, screenshots, or reference video into a planned, edited, rendered, and quality-checked video project—using the tools available to the AI agent.
+
+> This repository contains an agent skill and production guidance. It is not itself a video editor, rendering engine, model, API key, or subscription. Actual output depends on the AI platform, tools, file access, and rendering environment available at run time.
+
+## What it does
+
+- Converts **script + voiceover** into a timed storyboard and complete production workflow (`/script`).
+- Creates videos from a brief or mixed media (`/video`).
+- Reviews an existing video with metadata, frame sampling, contact sheets, audio measurements, and time-coded recommendations (`/review`).
+- Extracts reusable editing grammar from a reference without copying protected expression (`/style`).
+- Repurposes long-form content into platform-specific edits (`/repurpose`).
+- Supports explainers, tutorials, documentaries, interviews, product films, demos, educational videos, promotional videos, and social clips.
+- Combines real footage, verified screen recordings, generated B-roll, diagrams, charts, typography, motion graphics, voiceover, captions, and code-based rendering.
+- Includes Bengali typography and a Bengali dark-tech explainer preset without forcing that style onto every genre.
+- Provides reusable briefs, storyboards, asset registers, claim logs, edit decision lists, captions, and delivery QA templates.
+
+## Quick start
+
+1. Install the skill using the instructions in [INSTALL.md](INSTALL.md).
+2. Give your AI agent the script, final voiceover, and any brand/media assets.
+3. Ask for `/script` or use the default prompt below.
+4. Review the storyboard and any flagged script/audio discrepancies.
+5. Authorise asset generation, external services, and rendering when required.
+6. Inspect the final MP4 and editable project before publication.
+
+### Default prompt
+
+```text
+/script
+Use my attached approved script and final voiceover to produce a complete professional video. Analyse the audio, align the narration to the script, create a scene-by-scene storyboard, choose the best production approach for each scene, build the edit with purposeful motion graphics, captions and sound design, render the requested deliverables, and run final quality checks. Preserve the approved meaning. Do not invent facts, UI, or results. Tell me clearly what was rendered and what was actually inspected.
+```
+
+## Operating modes
+
+| Mode | Use it for |
+|---|---|
+| `/script` | Script + voiceover to complete video. This is the default when both are supplied. |
+| `/video` | A new video from a brief, assets, or mixed inputs. |
+| `/review` | Technical and visual review of an existing video. |
+| `/style` | Analyse a reference video's editing grammar and create an original adaptation. |
+| `/repurpose` | Find meaningful moments and create separate platform-specific edits. |
+
+The host AI may not implement slash commands natively. In that case, type the command as the first word of your prompt; the skill defines the intended workflow.
+
+## Production workflow
+
+1. **Understand** — inspect the brief, source files, brand context, audience, platform, and available tools.
+2. **Plan** — create the creative brief, beat sheet, storyboard, and asset/claim plan.
+3. **Design** — define visual hierarchy, typography, palette, layout, motion language, and safe areas.
+4. **Produce** — record or generate footage, create diagrams/UI overlays, and prepare voice/audio assets.
+5. **Edit** — assemble scenes, timing, transitions, captions, music, and sound effects.
+6. **Render** — use an available editor or renderer such as Remotion, Hyperframes, or FFmpeg where appropriate.
+7. **Inspect** — check the actual rendered file, not just the source project or preview.
+8. **Deliver** — provide the requested video, source project, captions, asset/claim logs, and QA report when supported.
+
+## Repository layout
+
+```text
+.
+├── .claude-plugin/              # Claude Code plugin manifest
+├── .github/                     # CI, release workflow, issue/PR templates
+├── docs/                        # Reviewer and maintainer guidance
+├── scripts/                     # Repository validation and skill ZIP builder
+├── skills/
+│   └── universal-ai-video-production/
+│       ├── SKILL.md              # Main agent instructions
+│       ├── agents/               # Client-specific metadata
+│       ├── assets/               # Reference board and skill icon
+│       ├── evals/                # Behavioural test prompts
+│       ├── references/           # Detailed production playbooks
+│       ├── scripts/              # Media QA and skill validation
+│       └── templates/            # Brief, storyboard, captions, QA, logs
+├── tests/                       # Automated repository tests
+├── INSTALL.md
+├── TESTING.md
+├── THIRD_PARTY_NOTICES.md
+└── LICENSE
+```
+
+## Requirements and capabilities
+
+- **Core skill:** Markdown-capable AI agent with access to the skill files.
+- **Video inspection:** Python 3.10+ and FFmpeg/ffprobe for the included media QA helper. OpenCV is optional for decoded-frame scans.
+- **Code-rendered video:** Node.js and the chosen renderer's dependencies when using Remotion or Hyperframes.
+- **AI video/avatar tools:** Optional; require the provider's own account, permissions, API access, and current terms.
+- **Audio transcription/TTS:** Optional; requires an available tool and permission to process the media.
+
+The skill must adapt to the tools actually available. It must never claim that an MP4 was rendered, an audio track was listened to, or every frame was visually reviewed unless that action was actually performed.
+
+## Validate the repository
+
+```bash
+python scripts/validate_repository.py
+python -m unittest discover -s tests -v
+```
+
+For a portable standalone skill ZIP:
+
+```bash
+python scripts/build_skill_zip.py
+```
+
+For video metadata, contact sheets, audio measurements, and frame-scan candidates:
+
+```bash
+python skills/universal-ai-video-production/scripts/media_qa.py path/to/video.mp4
+```
+
+See [TESTING.md](TESTING.md), [docs/reviewer-checklist.md](docs/reviewer-checklist.md), and [docs/github-publish-guide.md](docs/github-publish-guide.md) for testing and publishing steps. Automated tests validate package integrity and structure; they do not prove that an AI-generated video is creatively excellent. Human review remains required.
+
+## Sources and licensing
+
+This skill combines original production guidance, user-supplied Bengali style material, and adapted video workflow concepts. Remotion upstream skill text is not redistributed because the supplied archive did not contain an explicit licence; the skill instead links to official Remotion resources. Read [THIRD_PARTY_NOTICES.md](THIRD_PARTY_NOTICES.md) and [NOTICE.md](NOTICE.md) before redistributing or publishing. The root MIT licence applies to original contributions by the named author, not to separately identified third-party material.
+
+## Contributing
+
+See [CONTRIBUTING.md](CONTRIBUTING.md). Please include a test case when changing the skill's behaviour. Before making the repository public, complete [docs/release-checklist.md](docs/release-checklist.md).
+
+## Author
+
+**Abu Salah Musha Lemon**
+
+## Version
+
+**1.0.0 — First public release**

@@ -1,0 +1,24 @@
+# Creative Brief
+
+- Project title:
+- Video genre:
+- Audience:
+- Viewer promise / central question:
+- Desired viewer outcome:
+- Language(s):
+- Target platform(s):
+- Aspect ratio(s):
+- Target duration:
+- Script source/version:
+- Voiceover source/version:
+- Visual style / brand guide:
+- Required assets:
+- Factual claims needing verification:
+- CTA (only if requested/approved):
+- Music / sound direction:
+- Caption requirements:
+- Rights / privacy restrictions:
+- Renderer/editor available:
+- Deliverables:
+- Assumptions:
+- Open blockers:
