@@ -26,7 +26,9 @@ if skill.exists():
         errors.append("SKILL.md must begin with YAML frontmatter")
     parts = text.split("---", 2)
     frontmatter = parts[1] if len(parts) == 3 else ""
-    for field in ("name:", "description:", "license:", "metadata:", "author:", 'version: "1.0.0"'):
+    version_match = re.search(r'^\s+version:\s+["\']([^"\']+)["\']\s*$', frontmatter, re.MULTILINE)
+    version = version_match.group(1) if version_match else ""
+    for field in ("name:", "description:", "license:", "metadata:", "author:", f'version: "{version}"'):
         if field not in frontmatter:
             errors.append(f"Missing frontmatter field: {field}")
     for mode in ("/script", "/video", "/review", "/style", "/repurpose"):
@@ -52,8 +54,8 @@ if evals_path.exists():
         cases = data.get("evals", [])
         if data.get("skill_name") != "universal-ai-video-production":
             errors.append("evals.json has an unexpected skill_name")
-        if data.get("version") != "1.0.0":
-            errors.append("evals.json version must match 1.0.0")
+        if data.get("version") != version:
+            errors.append(f"evals.json version must match {version}")
         if len(cases) < 10:
             errors.append("Expected at least 10 behavioural evaluation cases")
         ids = [case.get("id") for case in cases]

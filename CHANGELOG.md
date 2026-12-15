@@ -2,6 +2,16 @@
 
 All notable changes to this project are documented here.
 
+## [1.0.1] — 2026-12-15
+
+Added the portable OpenAI Agent Plugin package and ChatGPT/Codex installation paths. The core video-production workflow is unchanged.
+
+- Added the root Agent Plugins `plugin.json` manifest with OpenAI presentation metadata.
+- Added a ChatGPT-compatible plugin ZIP builder and GitHub Release asset.
+- Added a repository marketplace entry for Git-backed installation in supported ChatGPT desktop/Codex environments.
+- Expanded CI and automated checks to validate the portable plugin package.
+- Updated installation and release documentation for current ChatGPT plugin import behaviour.
+
 ## [1.0.0] — 2026-12-15
 
 First public release, consolidated from the supplied source packages and the reviewed sample video.

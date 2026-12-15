@@ -5,8 +5,8 @@ from zipfile import ZIP_DEFLATED, ZipFile
 
 ROOT = Path(__file__).resolve().parents[1]
 SKILL = ROOT / "skills" / "universal-ai-video-production"
-VERSION = "1.0.0"
-OUT = ROOT / "dist" / f"universal-ai-video-production-{VERSION}.zip"
+VERSION = (ROOT / "VERSION").read_text(encoding="utf-8").strip()
+OUT = ROOT / "dist" / f"universal-ai-video-production-skill-{VERSION}.zip"
 
 if not (SKILL / "SKILL.md").is_file():
     raise SystemExit("Skill folder or SKILL.md not found")

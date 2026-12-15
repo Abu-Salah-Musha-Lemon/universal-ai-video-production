@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+
+# Node / Remotion / Hyperframes
+node_modules/
+dist/
+build/
+.cache/
+
+# Secrets and local configuration
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Generated media and QA output
+*.mp4
+*.mov
+*.mkv
+*_qa/
+qa-output/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/

@@ -1,0 +1,21 @@
+{
+  "name": "abu-salah-musha-lemon-plugins",
+  "interface": {
+    "displayName": "Abu Salah Musha Lemon Plugins"
+  },
+  "plugins": [
+    {
+      "name": "universal-ai-video-production",
+      "source": {
+        "source": "url",
+        "url": "https://github.com/Abu-Salah-Musha-Lemon/universal-ai-video-production",
+        "ref": "main"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Productivity"
+    }
+  ]
+}

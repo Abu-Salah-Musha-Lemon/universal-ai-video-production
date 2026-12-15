@@ -27,9 +27,39 @@ Copy the skill directory into the agent's documented skills directory. Common Co
 
 The core `SKILL.md` is provider-neutral. `agents/openai.yaml` supplies optional OpenAI-compatible UI metadata where supported.
 
-## ChatGPT
+## ChatGPT (portable Agent Plugin)
 
-Skill import and custom-agent support vary by ChatGPT product, workspace, and plan. If your ChatGPT client exposes a Skills/custom-agent import workflow, use the standalone ZIP produced by `scripts/build_skill_zip.py`. If it does not, attach `SKILL.md` and the required `references/` files to a Project or supported Work environment and instruct the agent to follow them. Do not assume that uploading a ZIP to an ordinary chat automatically installs a persistent skill.
+The repository root contains `plugin.json`, and `skills/` contains the production skill. Build the distributable plugin with:
+
+```bash
+python scripts/build_plugin_zip.py
+```
+
+The output is `dist/universal-ai-video-production-plugin-1.0.1.zip`.
+
+### Import a personal plugin ZIP in ChatGPT web
+
+1. Download the plugin ZIP from the repository's [GitHub Releases](https://github.com/Abu-Salah-Musha-Lemon/universal-ai-video-production/releases) or build it locally.
+2. Open ChatGPT on the web and open **Plugins**.
+3. Choose **Add ZIP file** if the option is available for your account/workspace.
+4. Select `universal-ai-video-production-plugin-1.0.1.zip` and complete the import.
+5. Start a new chat and try `/script` with an approved script and final voiceover.
+
+Importing a personal ZIP creates a copy; it does not automatically receive later GitHub updates. Upload a new ZIP version when you want to update that imported copy. Availability and permissions depend on the account/workspace.
+
+### Install from this GitHub repository in supported ChatGPT desktop / Codex clients
+
+This repository includes `.agents/plugins/marketplace.json`. Where Git-backed plugin marketplaces are supported, run:
+
+```bash
+codex plugin marketplace add Abu-Salah-Musha-Lemon/universal-ai-video-production --ref main
+```
+
+Then restart the ChatGPT desktop app, open the Plugins Directory, select the **Abu Salah Musha Lemon Plugins** marketplace, and install **Universal AI Video Production**. The marketplace route is for supported desktop/Codex clients; it is not the same as importing a personal ZIP in ChatGPT web.
+
+### Important capability note
+
+This is a **skills-only plugin**. It provides repeatable video-production instructions, references, templates, and QA helpers. It does not itself supply a video renderer, AI video model, stock-media subscription, TTS service, or MCP tools. Actual rendering requires the host AI to have access to suitable video tools or a local environment with the required dependencies. The skill must clearly report when it can only provide a storyboard, source project, or edit handoff instead of a rendered MP4.
 
 ## Other AI platforms
 
