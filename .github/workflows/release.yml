@@ -8,30 +8,67 @@ on:
 permissions:
   contents: write
 
+concurrency:
+  group: release-${{ github.ref }}
+  cancel-in-progress: false
+
 jobs:
   release:
     runs-on: ubuntu-latest
     steps:
-      - name: Check out repository
+      - name: Check out tagged repository
         uses: actions/checkout@v4
       - name: Set up Python
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
-      - name: Validate repository
+      - name: Verify tag matches package version
+        shell: bash
+        run: |
+          set -euo pipefail
+          VERSION="$(cat VERSION)"
+          test "$GITHUB_REF_NAME" = "v$VERSION" || {
+            echo "Tag $GITHUB_REF_NAME does not match v$VERSION"; exit 1;
+          }
+      - name: Validate repository and run tests
         run: |
           python scripts/validate_repository.py
           python -m unittest discover -s tests -v
-      - name: Build standalone skill ZIP
-        run: python scripts/build_skill_zip.py
-      - name: Build portable plugin ZIP
-        run: python scripts/build_plugin_zip.py
-      - name: Create GitHub release and attach skill and plugin ZIPs
+      - name: Build and validate release assets
+        run: python scripts/build_release.py
+      - name: Verify release checksums
+        shell: bash
+        run: |
+          set -euo pipefail
+          VERSION="$(cat VERSION)"
+          cd dist
+          sha256sum -c "SHA256SUMS-$VERSION.txt"
+      - name: Create GitHub release and attach validated ZIPs
         env:
           GH_TOKEN: ${{ github.token }}
+        shell: bash
         run: |
+          set -euo pipefail
           VERSION="$(cat VERSION)"
-          gh release create "${GITHUB_REF_NAME}" \
-            "dist/universal-ai-video-production-skill-${VERSION}.zip" \
-            "dist/universal-ai-video-production-plugin-${VERSION}.zip" \
-            --generate-notes
+          assets=(
+            "dist/universal-ai-video-production-plugin-$VERSION.zip"
+            "dist/universal-ai-video-production-skill-$VERSION.zip"
+            "dist/SHA256SUMS-$VERSION.txt"
+          )
+          if gh release view "$GITHUB_REF_NAME" >/dev/null 2>&1; then
+            # Attach only missing files to a pre-created release. Never overwrite assets.
+            existing="$(gh release view "$GITHUB_REF_NAME" --json assets --jq '.assets[].name')"
+            for file in "${assets[@]}"; do
+              if grep -Fxq "$(basename "$file")" <<< "$existing"; then
+                # Verify the existing bytes before treating a rerun as successful.
+                temp="$(mktemp -d)"
+                gh release download "$GITHUB_REF_NAME" --pattern "$(basename "$file")" --dir "$temp"
+                cmp "$file" "$temp/$(basename "$file")"
+                rm -rf "$temp"
+              else
+                gh release upload "$GITHUB_REF_NAME" "$file"
+              fi
+            done
+          else
+            gh release create "$GITHUB_REF_NAME" "${assets[@]}" --verify-tag --generate-notes
+          fi

@@ -2,7 +2,7 @@
 
 **Plugin:** Universal AI Video Production  
 **Author:** Abu Salah Musha Lemon  
-**Version:** 1.0.1
+**Version:** 1.0.2
 
 ## Package format
 
@@ -10,10 +10,16 @@ The repository follows the portable Agent Plugins layout: a root `plugin.json` m
 
 ## Option A — ChatGPT web: import a personal ZIP
 
-1. Download `universal-ai-video-production-plugin-1.0.1.zip` from the [GitHub Releases page](https://github.com/Abu-Salah-Musha-Lemon/universal-ai-video-production/releases), or build it locally with `python scripts/build_plugin_zip.py`.
+1. Download `universal-ai-video-production-plugin-1.0.2.zip` from the [GitHub Releases page](https://github.com/Abu-Salah-Musha-Lemon/universal-ai-video-production/releases), or build it locally with `python scripts/build_plugin_zip.py`.
 2. In ChatGPT web, open **Plugins** and select **Add ZIP file** when that option is available.
 3. Choose the ZIP and complete import.
 4. Start a new conversation and invoke `/script`, `/video`, `/review`, `/style`, or `/repurpose`.
+
+**Important:** choose the named `universal-ai-video-production-plugin-1.0.2.zip` asset, not GitHub's Code → Download ZIP or Source code (zip). The local validator reports a clear error for a wrapped repository archive:
+
+```bash
+python scripts/validate_package.py dist/universal-ai-video-production-plugin-1.0.2.zip --kind plugin --compare-source
+```
 
 The import is a copy, not a live GitHub connection. It will not receive automatic updates; upload a new ZIP to update it. Availability depends on account and workspace permissions.
 

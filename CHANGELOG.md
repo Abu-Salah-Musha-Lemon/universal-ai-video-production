@@ -2,6 +2,15 @@
 
 All notable changes to this project are documented here.
 
+## [1.0.2] — 2026-12-16
+
+- Kept the production workflow and all five operating modes intact; updated release metadata only within the skill.
+- Build deterministic root-level portable plugin and standalone skill ZIPs with a shared packaging implementation.
+- Validate archive integrity, expected layout, safe file paths, manifest metadata, file inventory and source byte parity.
+- Reject repository source archives with an enclosing directory and explain which Release asset to use.
+- Harden CI and tag-triggered releases, ensure tag/version consistency, and ship SHA-256 checksums.
+- Clarify manual importing, release distribution, and platform-specific acceptance testing; actual host installation still requires a manual smoke test.
+
 ## [1.0.1] — 2026-12-15
 
 Added the portable OpenAI Agent Plugin package and ChatGPT/Codex installation paths. The core video-production workflow is unchanged.

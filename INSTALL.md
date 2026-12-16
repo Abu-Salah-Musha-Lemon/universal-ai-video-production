@@ -35,15 +35,19 @@ The repository root contains `plugin.json`, and `skills/` contains the productio
 python scripts/build_plugin_zip.py
 ```
 
-The output is `dist/universal-ai-video-production-plugin-1.0.1.zip`.
+The output is `dist/universal-ai-video-production-plugin-1.0.2.zip`.
 
 ### Import a personal plugin ZIP in ChatGPT web
+
+**Do not use Code → Download ZIP or the Release page's automatic Source code (zip).** Use the named portable Plugin asset under Releases → Assets; it has no enclosing repository directory. Do not extract it before uploading.
 
 1. Download the plugin ZIP from the repository's [GitHub Releases](https://github.com/Abu-Salah-Musha-Lemon/universal-ai-video-production/releases) or build it locally.
 2. Open ChatGPT on the web and open **Plugins**.
 3. Choose **Add ZIP file** if the option is available for your account/workspace.
-4. Select `universal-ai-video-production-plugin-1.0.1.zip` and complete the import.
+4. Select `universal-ai-video-production-plugin-1.0.2.zip` and complete the import.
 5. Start a new chat and try `/script` with an approved script and final voiceover.
+
+The v1.0.1 portable plugin package was reported by the owner to install in both ChatGPT and Claude. Version 1.0.2 retains the same root manifest layout; use the standalone Skill ZIP in Claude if its plugin importer rejects the new version. See [packaging troubleshooting](docs/packaging-troubleshooting.md) for the local validator and manual acceptance checklist.
 
 Importing a personal ZIP creates a copy; it does not automatically receive later GitHub updates. Upload a new ZIP version when you want to update that imported copy. Availability and permissions depend on the account/workspace.
 

@@ -5,8 +5,8 @@ compatibility: Designed for Agent Skills-compatible AI tools with filesystem acc
 license: MIT
 metadata:
   author: "Abu Salah Musha Lemon"
-  version: "1.0.1"
-  release: "2026-12-15"
+  version: "1.0.2"
+  release: "2026-12-16"
 ---
 
 # Universal AI Video Production

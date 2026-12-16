@@ -1,9 +1,10 @@
 # Testing and evaluation guide
 
-This repository has two kinds of tests:
+This repository has three kinds of tests:
 
 1. **Automated repository tests** — validate files, metadata, links, JSON, and package structure.
-2. **Behavioural skill tests** — prompts in `skills/universal-ai-video-production/evals/evals.json` used by a human reviewer to check an AI agent's decisions and output.
+2. **Archive regression tests** — detect wrapped GitHub source archives, missing files, unsafe paths, corruption, mismatched metadata, and source-byte differences.
+3. **Behavioural skill tests** — prompts in `skills/universal-ai-video-production/evals/evals.json` used by a human reviewer to check an AI agent's decisions and output.
 
 Passing automated tests does not prove that an AI-generated video is visually excellent. A human must inspect the rendered file and the editable project.
 
@@ -14,7 +15,12 @@ Requirements: Python 3.10 or later. No third-party Python packages are required 
 ```bash
 python scripts/validate_repository.py
 python -m unittest discover -s tests -v
+python scripts/build_release.py
+python scripts/validate_package.py dist/universal-ai-video-production-plugin-1.0.2.zip --kind plugin --compare-source
+python scripts/validate_package.py dist/universal-ai-video-production-skill-1.0.2.zip --kind skill --compare-source
 ```
+
+These are local structural tests, not the real ChatGPT or Claude installation tests. Complete the manual import checklist in [docs/packaging-troubleshooting.md](docs/packaging-troubleshooting.md).
 
 Optional media QA requirements: FFmpeg and ffprobe in `PATH`; OpenCV is optional.
 

@@ -14,7 +14,7 @@ class RepositoryTests(unittest.TestCase):
             "README.md", "LICENSE", "NOTICE.md", "THIRD_PARTY_NOTICES.md",
             "INSTALL.md", "TESTING.md", "CONTRIBUTING.md", "CITATION.cff",
             ".github/workflows/ci.yml", ".github/workflows/release.yml",
-            "plugin.json", ".agents/plugins/marketplace.json", "scripts/build_plugin_zip.py", "docs/openai-plugin-install.md", "docs/apply-v1.0.1-update.md",
+            "plugin.json", ".agents/plugins/marketplace.json", "scripts/build_plugin_zip.py", "docs/openai-plugin-install.md", "docs/apply-v1.0.2-update.md",
             "docs/reviewer-checklist.md", "docs/reviewer-feedback-template.md",
         ]:
             with self.subTest(path=rel):

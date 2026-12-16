@@ -10,7 +10,10 @@ permissions:
 
 jobs:
   validate:
-    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        os: [ubuntu-latest, windows-latest]
+    runs-on: ${{ matrix.os }}
     steps:
       - name: Check out repository
         uses: actions/checkout@v4
@@ -22,12 +25,11 @@ jobs:
         run: python scripts/validate_repository.py
       - name: Run automated tests
         run: python -m unittest discover -s tests -v
-      - name: Build standalone skill archive
-        run: python scripts/build_skill_zip.py
-      - name: Build portable Agent Plugin archive
-        run: python scripts/build_plugin_zip.py
-      - name: Check generated archives
-        run: |
-          VERSION="$(cat VERSION)"
-          python -m zipfile -t "dist/universal-ai-video-production-skill-${VERSION}.zip"
-          python -m zipfile -t "dist/universal-ai-video-production-plugin-${VERSION}.zip"
+      - name: Build and validate release assets
+        run: python scripts/build_release.py
+      - name: Upload installable ZIP previews
+        uses: actions/upload-artifact@v4
+        with:
+          name: installable-packages-${{ matrix.os }}
+          path: dist/
+          if-no-files-found: error
