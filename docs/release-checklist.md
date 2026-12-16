@@ -17,10 +17,13 @@ Complete this before publishing a public release or distributing an updated plug
 - [ ] Confirm CI passes on GitHub.
 - [ ] Check README links and installation instructions.
 - [ ] Validate root `plugin.json` against the portable Agent Plugins schema.
-- [ ] Build and inspect both standalone Skill and portable Plugin ZIPs.
+- [ ] Run `python scripts/build_release.py` and verify both ZIPs plus SHA-256 checksums.
+- [ ] Test the actual Plugin ZIP via ChatGPT web's Add ZIP file and Claude's compatible import flow.
+- [ ] Test the Skill ZIP separately in Claude / Agent Skills.
+- [ ] Confirm that GitHub source archives are not advertised as installable ZIPs.
 - [ ] Confirm `.agents/plugins/marketplace.json` points to the intended repository/ref.
 - [ ] Check that no API keys, `.env` files, private user media, or client data are committed.
-- [ ] Check author and version metadata: Abu Salah Musha Lemon / 1.0.1.
+- [ ] Check author and version metadata: Abu Salah Musha Lemon / 1.0.3.
 
 ## Reviewer acceptance
 
@@ -34,7 +37,7 @@ Complete this before publishing a public release or distributing an updated plug
 2. Preserve hidden folders, including `.github/`, `.claude-plugin/`, and `.agents/`.
 3. Confirm the `main` branch contains root `plugin.json`, `skills/`, and the marketplace catalog.
 4. Wait for the GitHub Actions validation workflow to pass.
-5. After reviewer approval, create and push the tag `v1.0.1`.
-6. The release workflow builds and attaches both the standalone Agent Skill ZIP and portable Agent Plugin ZIP.
+5. After reviewer approval, create and push the tag `v1.0.3`.
+6. The release workflow validates the tag, builds and attaches both ZIPs plus SHA-256 checksums. Confirm the named assets are available under Releases.
 
 **Important:** If rights to the Bengali reference board or source material cannot be confirmed, do not publish those files publicly. Remove or replace them with original material and update the notices before release.

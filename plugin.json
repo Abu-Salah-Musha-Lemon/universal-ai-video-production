@@ -1,7 +1,7 @@
 {
   "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
   "name": "universal-ai-video-production",
-  "version": "1.0.1",
+  "version": "1.0.3",
   "description": "Plan, create, edit, render, review, and quality-check professional videos across genres using scripts, voiceovers, footage, motion graphics, captions, and available AI or code-based tools.",
   "author": {
     "name": "Abu Salah Musha Lemon",

@@ -2,8 +2,8 @@
 
 **A multi-genre, AI-agent video production skill**  
 **Author:** Abu Salah Musha Lemon  
-**Version:** 1.0.1  
-**Release:** 15 December 2026
+**Version:** 1.0.3  
+**Release:** 16 December 2026
 
 Turn a brief, script, voiceover, footage, screenshots, or reference video into a planned, edited, rendered, and quality-checked video project—using the tools available to the AI agent.
 
@@ -25,10 +25,22 @@ Turn a brief, script, voiceover, footage, screenshots, or reference video into a
 
 This repository now includes the portable Agent Plugins manifest at the repository root (`plugin.json`). The plugin is **skills-only**: it packages production instructions, references, templates, and QA helpers. It does not bundle a hosted renderer, video-generation model, or MCP server. Rendering depends on the tools available in the host environment.
 
-- **ChatGPT web:** download the `universal-ai-video-production-plugin-1.0.1.zip` asset from [GitHub Releases](https://github.com/Abu-Salah-Musha-Lemon/universal-ai-video-production/releases), then use Plugins → Add ZIP file when that option is available. Importing a ZIP creates a copy and does not automatically sync later GitHub changes.
+- **ChatGPT web:** download the `universal-ai-video-production-plugin-1.0.3.zip` asset from [GitHub Releases](https://github.com/Abu-Salah-Musha-Lemon/universal-ai-video-production/releases), then use Plugins → Add ZIP file when that option is available. Importing a ZIP creates a copy and does not automatically sync later GitHub changes.
 - **ChatGPT desktop / Codex with marketplace support:** this repository includes `.agents/plugins/marketplace.json`. Add the GitHub marketplace with `codex plugin marketplace add Abu-Salah-Musha-Lemon/universal-ai-video-production --ref main`, then restart the desktop app and install the plugin from the Plugins Directory.
 - **Claude Code:** continue using `.claude-plugin/plugin.json` and the skill folder.
 - **Claude.ai / other Agent Skills hosts:** use the standalone skill ZIP or the documented skill-folder installation.
+
+### Download the correct ZIP
+
+| ZIP from GitHub Releases → Assets | Intended use |
+|---|---|
+| [Portable Plugin ZIP](https://github.com/Abu-Salah-Musha-Lemon/universal-ai-video-production/releases/download/v1.0.3/universal-ai-video-production-plugin-1.0.3.zip) | ChatGPT web (Add ZIP file); try the same package in Claude where supported |
+| [Standalone Skill ZIP](https://github.com/Abu-Salah-Musha-Lemon/universal-ai-video-production/releases/download/v1.0.3/universal-ai-video-production-skill-1.0.3.zip) | Claude custom Skills and other Agent Skills hosts |
+| `SHA256SUMS-1.0.3.txt` | Verify the downloaded assets |
+
+**Do not upload GitHub's Code → Download ZIP or the automatically generated Source code (zip) to ChatGPT's plugin importer.** GitHub adds an enclosing directory; an installable portable plugin needs `plugin.json` and `skills/` at its ZIP root. Use the named Release asset instead. The owner confirmed that the v1.0.1 portable Plugin Package installed in both ChatGPT and Claude; the v1.0.3 archive keeps that layout. A new host-install smoke test is still required.
+
+If the named assets have not yet been published, clone the repository and run `python scripts/build_release.py`. See [Packaging and installation troubleshooting](docs/packaging-troubleshooting.md).
 
 Public-directory submission is a separate review process; a valid ZIP does not automatically publish the plugin publicly.
 
@@ -127,7 +139,7 @@ For video metadata, contact sheets, audio measurements, and frame-scan candidate
 python skills/universal-ai-video-production/scripts/media_qa.py path/to/video.mp4
 ```
 
-See [INSTALL.md](INSTALL.md), [docs/openai-plugin-install.md](docs/openai-plugin-install.md), [docs/apply-v1.0.1-update.md](docs/apply-v1.0.1-update.md), [TESTING.md](TESTING.md), [docs/reviewer-checklist.md](docs/reviewer-checklist.md), and [docs/github-publish-guide.md](docs/github-publish-guide.md) for testing and publishing steps. Automated tests validate package integrity and structure; they do not prove that an AI-generated video is creatively excellent. Human review remains required.
+See [INSTALL.md](INSTALL.md), [docs/openai-plugin-install.md](docs/openai-plugin-install.md), [docs/apply-v1.0.3-update.md](docs/apply-v1.0.3-update.md), [TESTING.md](TESTING.md), [docs/reviewer-checklist.md](docs/reviewer-checklist.md), and [docs/github-publish-guide.md](docs/github-publish-guide.md) for testing and publishing steps. Automated tests validate package integrity and structure; they do not prove that an AI-generated video is creatively excellent. Human review remains required.
 
 ## Sources and licensing
 
@@ -143,4 +155,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Please include a test case when changing
 
 ## Version
 
-**1.0.1 — Portable Agent Plugin package and installation updates**
+**1.0.3 — Windows ZIP validation hotfix**
