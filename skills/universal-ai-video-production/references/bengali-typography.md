@@ -43,3 +43,9 @@ Use this reference whenever the video contains Bengali, mixed Bengali-English, o
 - Captions are technically inside the frame but hidden by app controls.
 - Long English terms force awkward Bengali line breaks.
 - AI-generated images/videos contain pseudo-Bengali text. Replace it with editable text overlays.
+
+## Mobile proof and cue timing
+
+Before batch render, create a proof frame containing the longest Bengali caption, mixed Bengali/English names, digits and representative conjuncts; inspect the exported frame and a phone-sized version. Use an actual shaping-capable renderer (e.g. HTML/browser or a text-shaping library with an available font). Rendering individual Unicode codepoints with naive image text routines can corrupt clusters. Avoid text baked into generated visual assets; precompose correct text as a separate layer.
+
+If word-level timestamps are absent, keep phrase-level emphasis instead of estimating karaoke onset for every word. Log whether timing comes from an aligned transcript, supplied SRT or provisional text. The SRT validator detects overlap and out-of-bounds cues and flags approximate reading-speed risks, not spoken-word mismatch or glyph errors. Visually check all critical text and use native-language proofing where possible.

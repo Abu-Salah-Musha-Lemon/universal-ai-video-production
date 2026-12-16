@@ -16,13 +16,13 @@ Requirements: Python 3.10 or later. No third-party Python packages are required 
 python scripts/validate_repository.py
 python -m unittest discover -s tests -v
 python scripts/build_release.py
-python scripts/validate_package.py dist/universal-ai-video-production-plugin-1.0.3.zip --kind plugin --compare-source
-python scripts/validate_package.py dist/universal-ai-video-production-skill-1.0.3.zip --kind skill --compare-source
+python scripts/validate_package.py dist/universal-ai-video-production-plugin-1.1.0.zip --kind plugin --compare-source
+python scripts/validate_package.py dist/universal-ai-video-production-skill-1.1.0.zip --kind skill --compare-source
 ```
 
 These are local structural tests, not the real ChatGPT or Claude installation tests. Complete the manual import checklist in [docs/packaging-troubleshooting.md](docs/packaging-troubleshooting.md).
 
-Optional media QA requirements: FFmpeg and ffprobe in `PATH`; OpenCV is optional.
+Optional media QA and render-smoke requirements: FFmpeg (with libx264) and ffprobe in `PATH`. Integration tests skip if unavailable; Ubuntu CI explicitly provisions FFmpeg. Python-only timeline checks always run.
 
 ```bash
 python skills/universal-ai-video-production/scripts/media_qa.py path/to/video.mp4
@@ -72,3 +72,18 @@ Evaluate these six categories:
 - Score, blockers, and recommended changes.
 
 Use [docs/reviewer-feedback-template.md](docs/reviewer-feedback-template.md) to submit feedback.
+
+
+## v1.1.0 production validation
+
+```bash
+python -m unittest discover -s tests -p test_production.py -v
+python skills/universal-ai-video-production/scripts/timeline_qa.py project/timeline.json --srt project/captions.srt
+python skills/universal-ai-video-production/scripts/media_qa.py final.mp4 --timeline project/timeline.json --srt project/captions.srt --require-audio
+```
+
+The integration fixture creates a synthetic test card, test-pattern moving clip and test tone, assembles a real 120-frame (4-second, 30 fps) MP4, verifies audio presence/count, scans the full file, emits contact/boundary sheets, and rejects a short clip, existing output, and a missing requested audio stream. It is an engineering test, not a creative benchmark or proof of all host abilities.
+
+Behavioural cases in evals.json are **review prompts**, not passed tests merely because JSON validates. Re-run actual ChatGPT and Claude host installs, then create comparable projects from the same approved brief/audio. Inspect opening, midsection and closing, actual motion coverage, phrase alignment and rendered overlays, visual legibility, speech, mix, and final edit.
+
+See [v1.1.0 verification record](docs/verification-v1.1.0.md) for the independent production smoke test and remaining gates.

@@ -1,6 +1,6 @@
 # Reviewer / boss acceptance checklist
 
-Use this checklist after installing version 1.0.3 in the target AI platform. Attach only test media you are permitted to share.
+Use this checklist after installing version 1.1.0 in the target AI platform. Attach only test media you are permitted to share.
 
 ## Environment record
 

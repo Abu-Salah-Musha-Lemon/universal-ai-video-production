@@ -14,6 +14,11 @@ required = [
     root / "agents" / "openai.yaml",
     root / "evals" / "evals.json",
     root / "scripts" / "media_qa.py",
+    root / "scripts" / "timeline_qa.py",
+    root / "scripts" / "render_assembly.py",
+    root / "templates" / "timeline.json",
+    root / "references" / "audio-first-timeline.md",
+    root / "references" / "cinematic-direction.md",
 ]
 for path in required:
     if not path.exists():

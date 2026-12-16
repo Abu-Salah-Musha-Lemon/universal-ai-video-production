@@ -45,3 +45,13 @@ Animate the relationship, not just the objects. Use consistent direction, units,
 ## Remotion note
 
 In frame-based renderers, motion must be deterministic as a function of frame/time. Do not rely on browser CSS transitions that are not controlled by the renderer. Read `remotion-adapter.md` and the current official docs before coding.
+
+## Production-quality motion rules
+
+Plan each graphic with an explicit purpose, entry, readable hold, and exit. Establish the static layout first, then animate one primary focal point at a time. Use a shared easing system (gentle acceleration/deceleration and consistent timing) and intentional anticipation for cause-and-effect. When the voice names a number, term, or result, reveal the corresponding element rather than an unrelated decorative movement.
+
+For typography-heavy scenes, export a static proof at the target size, inspect the longest line and any bilingual shaping, then inspect entry/hold/exit frames. Do not use per-character animation that splits Bengali conjuncts or combining marks. Prefer phrase/word-group reveals if exact shaping and word anchors are unavailable. If a generated image or clip contains garbled text, remove it or generate a clean plate and add text in the actual renderer.
+
+Avoid relying on stock glow, repeated card pop-ins, universal zoom or constant whoosh sound effects. For educational graphics, prioritize causal progression, label legibility, meaningful highlights and a stable final state. For a cinematic scene, prioritize subject movement and motivated camera/sound transitions over overlay-heavy motion. Reuse verified components but vary the composition according to the beat.
+
+Use actual preview and rendered output to verify safe margins, no clashes with captions, and correct event order. A planned JSON event is not evidence that its graphic was rendered.

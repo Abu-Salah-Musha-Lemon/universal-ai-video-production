@@ -35,7 +35,7 @@ The repository root contains `plugin.json`, and `skills/` contains the productio
 python scripts/build_plugin_zip.py
 ```
 
-The output is `dist/universal-ai-video-production-plugin-1.0.3.zip`.
+The output is `dist/universal-ai-video-production-plugin-1.1.0.zip`.
 
 ### Import a personal plugin ZIP in ChatGPT web
 
@@ -44,10 +44,10 @@ The output is `dist/universal-ai-video-production-plugin-1.0.3.zip`.
 1. Download the plugin ZIP from the repository's [GitHub Releases](https://github.com/Abu-Salah-Musha-Lemon/universal-ai-video-production/releases) or build it locally.
 2. Open ChatGPT on the web and open **Plugins**.
 3. Choose **Add ZIP file** if the option is available for your account/workspace.
-4. Select `universal-ai-video-production-plugin-1.0.3.zip` and complete the import.
+4. Select `universal-ai-video-production-plugin-1.1.0.zip` and complete the import.
 5. Start a new chat and try `/script` with an approved script and final voiceover.
 
-The v1.0.1 portable plugin package was reported by the owner to install in both ChatGPT and Claude. Version 1.0.3 retains the same root manifest layout; use the standalone Skill ZIP in Claude if its plugin importer rejects the new version. See [packaging troubleshooting](docs/packaging-troubleshooting.md) for the local validator and manual acceptance checklist.
+The owner confirmed portable plugin v1.0.1 and v1.0.3 installation in ChatGPT and Claude, including v1.0.3 directly from the README release link. Version 1.1.0 retains the same root manifest layout; use the standalone Skill ZIP in Claude if its plugin importer rejects the new version. See [packaging troubleshooting](docs/packaging-troubleshooting.md) for the local validator and manual acceptance checklist.
 
 Importing a personal ZIP creates a copy; it does not automatically receive later GitHub updates. Upload a new ZIP version when you want to update that imported copy. Availability and permissions depend on the account/workspace.
 
@@ -72,7 +72,7 @@ If the platform supports Agent Skills, install the skill folder in its documente
 ## Optional tools
 
 - **FFmpeg + ffprobe:** Used by `scripts/media_qa.py` for metadata, contact sheets, black/freeze/silence candidates, and loudness measurements.
-- **OpenCV:** Optional decoded-frame scan for near-black and exact adjacent duplicate frames.
+- **Python:** The included timeline/SRT validator needs only the standard library. The FFmpeg fallback assembly and technical QA use FFmpeg and ffprobe, and require local assets.
 - **Remotion:** Install the official Remotion skill set separately when needed: `npx skills add remotion-dev/skills`. Verify the current official instructions and installed Remotion version.
 - **Hyperframes:** Install according to its current official documentation.
 - **AI video/avatar services:** Require separate accounts, API credentials, user permission, and provider-specific usage rights.

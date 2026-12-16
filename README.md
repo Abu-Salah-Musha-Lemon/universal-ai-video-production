@@ -2,7 +2,7 @@
 
 **A multi-genre, AI-agent video production skill**  
 **Author:** Abu Salah Musha Lemon  
-**Version:** 1.0.3  
+**Version:** 1.1.0  
 **Release:** 16 December 2026
 
 Turn a brief, script, voiceover, footage, screenshots, or reference video into a planned, edited, rendered, and quality-checked video project—using the tools available to the AI agent.
@@ -25,7 +25,7 @@ Turn a brief, script, voiceover, footage, screenshots, or reference video into a
 
 This repository now includes the portable Agent Plugins manifest at the repository root (`plugin.json`). The plugin is **skills-only**: it packages production instructions, references, templates, and QA helpers. It does not bundle a hosted renderer, video-generation model, or MCP server. Rendering depends on the tools available in the host environment.
 
-- **ChatGPT web:** download the `universal-ai-video-production-plugin-1.0.3.zip` asset from [GitHub Releases](https://github.com/Abu-Salah-Musha-Lemon/universal-ai-video-production/releases), then use Plugins → Add ZIP file when that option is available. Importing a ZIP creates a copy and does not automatically sync later GitHub changes.
+- **ChatGPT web:** download the `universal-ai-video-production-plugin-1.1.0.zip` asset from [GitHub Releases](https://github.com/Abu-Salah-Musha-Lemon/universal-ai-video-production/releases), then use Plugins → Add ZIP file when that option is available. Importing a ZIP creates a copy and does not automatically sync later GitHub changes.
 - **ChatGPT desktop / Codex with marketplace support:** this repository includes `.agents/plugins/marketplace.json`. Add the GitHub marketplace with `codex plugin marketplace add Abu-Salah-Musha-Lemon/universal-ai-video-production --ref main`, then restart the desktop app and install the plugin from the Plugins Directory.
 - **Claude Code:** continue using `.claude-plugin/plugin.json` and the skill folder.
 - **Claude.ai / other Agent Skills hosts:** use the standalone skill ZIP or the documented skill-folder installation.
@@ -34,15 +34,24 @@ This repository now includes the portable Agent Plugins manifest at the reposito
 
 | ZIP from GitHub Releases → Assets | Intended use |
 |---|---|
-| [Portable Plugin ZIP](https://github.com/Abu-Salah-Musha-Lemon/universal-ai-video-production/releases/download/v1.0.3/universal-ai-video-production-plugin-1.0.3.zip) | ChatGPT web (Add ZIP file); try the same package in Claude where supported |
-| [Standalone Skill ZIP](https://github.com/Abu-Salah-Musha-Lemon/universal-ai-video-production/releases/download/v1.0.3/universal-ai-video-production-skill-1.0.3.zip) | Claude custom Skills and other Agent Skills hosts |
-| `SHA256SUMS-1.0.3.txt` | Verify the downloaded assets |
+| [Portable Plugin ZIP](https://github.com/Abu-Salah-Musha-Lemon/universal-ai-video-production/releases/download/v1.1.0/universal-ai-video-production-plugin-1.1.0.zip) | ChatGPT web (Add ZIP file); try the same package in Claude where supported |
+| [Standalone Skill ZIP](https://github.com/Abu-Salah-Musha-Lemon/universal-ai-video-production/releases/download/v1.1.0/universal-ai-video-production-skill-1.1.0.zip) | Claude custom Skills and other Agent Skills hosts |
+| `SHA256SUMS-1.1.0.txt` | Verify the downloaded assets |
 
-**Do not upload GitHub's Code → Download ZIP or the automatically generated Source code (zip) to ChatGPT's plugin importer.** GitHub adds an enclosing directory; an installable portable plugin needs `plugin.json` and `skills/` at its ZIP root. Use the named Release asset instead. The owner confirmed that the v1.0.1 portable Plugin Package installed in both ChatGPT and Claude; the v1.0.3 archive keeps that layout. A new host-install smoke test is still required.
+**Do not upload GitHub's Code → Download ZIP or the automatically generated Source code (zip) to ChatGPT's plugin importer.** GitHub adds an enclosing directory; an installable portable plugin needs `plugin.json` and `skills/` at its ZIP root. Use the named Release asset instead. The owner confirmed that the v1.0.1 portable Plugin Package installed in both ChatGPT and Claude; the owner also verified v1.0.3 directly from the README Portable Plugin ZIP link in ChatGPT and Claude; v1.1.0 keeps that layout. Re-test v1.1.0 imports before release.
 
 If the named assets have not yet been published, clone the repository and run `python scripts/build_release.py`. See [Packaging and installation troubleshooting](docs/packaging-troubleshooting.md).
 
 Public-directory submission is a separate review process; a valid ZIP does not automatically publish the plugin publicly.
+
+## What's new in v1.1.0
+
+- Audio-first, frame-accurate timelines with explicit timing provenance and validation of scene gaps, overlaps, narration length, event anchors and SRT bounds.
+- Cinematic coverage, native-motion vs animated-still classification, continuity, typography proofing and deliberate motion graphics.
+- A local FFmpeg cut-assembly fallback for actual source assets; advanced text/graphics, complex transitions and generated footage still require the appropriate tools.
+- Full decode QA, timestamp-indexed contact sheets, cut-boundary samples, review-candidate intervals, explicit failed/skipped measurements, and iteration before delivery.
+
+See [audio-first timeline](skills/universal-ai-video-production/references/audio-first-timeline.md), [cinematic direction](skills/universal-ai-video-production/references/cinematic-direction.md), and [TESTING.md](TESTING.md). The v1.0.3 installation was confirmed on ChatGPT and Claude; v1.1.0 must be independently imported and tested on the actual hosts.
 
 ## Quick start
 
@@ -112,7 +121,7 @@ The host AI may not implement slash commands natively. In that case, type the co
 ## Requirements and capabilities
 
 - **Core skill:** Markdown-capable AI agent with access to the skill files.
-- **Video inspection:** Python 3.10+ and FFmpeg/ffprobe for the included media QA helper. OpenCV is optional for decoded-frame scans.
+- **Video inspection:** Python 3.10+ and FFmpeg/ffprobe for the included media QA helper. The v1.1.0 helper uses a strict FFmpeg decode pass without OpenCV.
 - **Code-rendered video:** Node.js and the chosen renderer's dependencies when using Remotion or Hyperframes.
 - **AI video/avatar tools:** Optional; require the provider's own account, permissions, API access, and current terms.
 - **Audio transcription/TTS:** Optional; requires an available tool and permission to process the media.
@@ -139,7 +148,7 @@ For video metadata, contact sheets, audio measurements, and frame-scan candidate
 python skills/universal-ai-video-production/scripts/media_qa.py path/to/video.mp4
 ```
 
-See [INSTALL.md](INSTALL.md), [docs/openai-plugin-install.md](docs/openai-plugin-install.md), [docs/apply-v1.0.3-update.md](docs/apply-v1.0.3-update.md), [TESTING.md](TESTING.md), [docs/reviewer-checklist.md](docs/reviewer-checklist.md), and [docs/github-publish-guide.md](docs/github-publish-guide.md) for testing and publishing steps. Automated tests validate package integrity and structure; they do not prove that an AI-generated video is creatively excellent. Human review remains required.
+See [INSTALL.md](INSTALL.md), [docs/openai-plugin-install.md](docs/openai-plugin-install.md), [docs/apply-v1.1.0-update.md](docs/apply-v1.1.0-update.md), [TESTING.md](TESTING.md), [docs/reviewer-checklist.md](docs/reviewer-checklist.md), and [docs/github-publish-guide.md](docs/github-publish-guide.md) for testing and publishing steps. Automated tests validate package integrity and structure; they do not prove that an AI-generated video is creatively excellent. Human review remains required.
 
 ## Sources and licensing
 
@@ -155,4 +164,4 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). Please include a test case when changing
 
 ## Version
 
-**1.0.3 — Windows ZIP validation hotfix**
+**1.1.0 — Audio-first production, cinematic direction and measurable QA**

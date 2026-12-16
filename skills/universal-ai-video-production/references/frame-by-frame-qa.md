@@ -55,3 +55,11 @@ Use precise wording:
 - `Preview rendered` is not the same as `final MP4 rendered`.
 
 Use `PASS`, `PASS WITH DISCLOSURES`, or `DRAFT / BLOCKED`. A critical failure must be fixed or disclosed.
+
+## Executable technical workflow (v1.1.0)
+
+Run `python scripts/media_qa.py final.mp4 --timeline timeline.json --srt captions.srt --require-audio --out final-qa` (omit optional inputs when not supplied). The tool reports full decode frame count, interval-level black/freeze/silence candidates, measured or skipped audio status, loudness/peak, caption ranges, planned frame count/dimensions and a sampling index. It emits contact sheets and, with a matching timeline, cut-adjacent boundary sheets. Add `--exact-duplicates` for an optional, slower full decoded-pixel hash scan; identical adjacent frames are review candidates, not proof of a defect. Use a fresh QA directory for every export.
+
+Read candidate start/end times and view the actual frames and playback. Open-ended candidates have no measured end; investigate them. Inspect contact-index.csv and boundary-index.csv to map each tile to its source PTS. Blank tiles at the end of a partial contact sheet are unused grid cells, not decoded black frames; use the index and source playback to verify. A `TECHNICAL_PASS` is not a final creative approval; `TECHNICAL_REVIEW_REQUIRED` means inspect warnings; `DRAFT_BLOCKED` means resolve errors. If a tool failed or was skipped, never describe its measurement as passed. This script does not measure exact speech-word or lip alignment.
+
+Perform a deliberate creative pass: visual intent/shot coverage, story rhythm, natural motion versus animated stills, face/hand continuity, typography and caption lanes, transitions, final subject consistency, and mix. Record the timestamp, evidence, severity, targeted fix and retest result for each defect. Preserve earlier draft and source.
