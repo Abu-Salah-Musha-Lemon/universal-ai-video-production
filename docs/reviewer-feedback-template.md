@@ -1,6 +1,6 @@
 # Universal AI Video Production — Reviewer Feedback
 
-- **Skill version:** 1.0.2
+- **Skill version:** 1.0.3
 - **Reviewer:**
 - **Date:**
 - **AI platform / model:**

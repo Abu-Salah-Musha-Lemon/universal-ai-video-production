@@ -19,7 +19,7 @@ required = [
     ROOT / "CONTRIBUTING.md", ROOT / "CITATION.cff",
     ROOT / ".claude-plugin" / "plugin.json", ROOT / "plugin.json",
     ROOT / ".agents" / "plugins" / "marketplace.json", ROOT / "scripts" / "build_plugin_zip.py",
-    ROOT / "docs" / "openai-plugin-install.md", ROOT / "docs" / "apply-v1.0.2-update.md",
+    ROOT / "docs" / "openai-plugin-install.md", ROOT / "docs" / "apply-v1.0.3-update.md",
     ROOT / "scripts" / "package_utils.py", ROOT / "scripts" / "validate_package.py",
     ROOT / "scripts" / "build_release.py", ROOT / "docs" / "packaging-troubleshooting.md",
     SKILL / "SKILL.md", SKILL / "evals" / "evals.json",

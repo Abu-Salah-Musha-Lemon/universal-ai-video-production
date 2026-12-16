@@ -1,7 +1,7 @@
 {
   "name": "Universal AI Video Production",
   "author": "Abu Salah Musha Lemon",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "release_date": "2026-12-15",
   "skill_path": "skills/universal-ai-video-production",
   "source_archives": [
@@ -19,7 +19,7 @@
     }
   ],
   "sample_video_review": "skills/universal-ai-video-production/references/sample-video-review.md",
-  "file_count": 83,
+  "file_count": 84,
   "files": [
     {
       "path": ".agents/plugins/marketplace.json",
@@ -29,7 +29,7 @@
     {
       "path": ".claude-plugin/plugin.json",
       "size": 264,
-      "sha256": "cc83ac09a739152c1ad819b93b49c81af424f56e79cc70138ab176a219f5d19d"
+      "sha256": "289576abe76ac9c5da99d82367df8539c0ea05ee8373bd2f6117362cf913c0a9"
     },
     {
       "path": ".editorconfig",
@@ -78,13 +78,13 @@
     },
     {
       "path": "CHANGELOG.md",
-      "size": 2492,
-      "sha256": "4892aa97d47778831acc54231d1748ef1de5b9ef0835b3615915f6f1cbb1f7d5"
+      "size": 3163,
+      "sha256": "fc8c97f7a4f7121d42b26d9dcd659e69cd41110628b09ba6ff87be9edb48a2fc"
     },
     {
       "path": "CITATION.cff",
       "size": 287,
-      "sha256": "bece8587ba8027ea46f1bb02603d12e06cb1eedb0bb62941dfd1ebcf5786714d"
+      "sha256": "aaa4fb450f9389ae30d10a298bbf2268d5dfffc38646d36f89b99abd719c7ba5"
     },
     {
       "path": "CODE_OF_CONDUCT.md",
@@ -99,7 +99,7 @@
     {
       "path": "INSTALL.md",
       "size": 5450,
-      "sha256": "663077c91f353bf2b28c85cf013838d87117e099ebc82488606131ed818bfb18"
+      "sha256": "92bd21d017a2533a2afa936eaef5506dc0304c8166a1e8d51be96cf8dabb3433"
     },
     {
       "path": "LICENSE",
@@ -109,12 +109,12 @@
     {
       "path": "NOTICE.md",
       "size": 777,
-      "sha256": "17577df9c38b37b1e65ec12192043ba2920084f82b1a7160d246e1b3772884a2"
+      "sha256": "379bc563944343315d43418e2a2947c7f7e56fd037b35bec99426f9025a63cdb"
     },
     {
       "path": "README.md",
-      "size": 10716,
-      "sha256": "aea1885b073c887a3daa4610e3f288c04eddbaa0f34d13ded6a2aadf99f1e1e1"
+      "size": 10688,
+      "sha256": "eb01fe581ece263b4250fc5fc3ed7c6db9d9d8ba3a26919b0af4ea5a0ea299c6"
     },
     {
       "path": "SECURITY.md",
@@ -134,7 +134,7 @@
     {
       "path": "TESTING.md",
       "size": 3310,
-      "sha256": "92cde4608c558a4d8d6ca9308333e54960089ac831189fc088ca89a1701fdeaa"
+      "sha256": "efc0180143b6f3fef75dc4eaebf28413c2ce6d3202486863559187be6092285c"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
@@ -149,7 +149,7 @@
     {
       "path": "VERSION",
       "size": 6,
-      "sha256": "9fd28642d3aca191e5c7fc2383cfd6fabb2aac8743f029dabb8989ac584e31bc"
+      "sha256": "f5e5c9534532840fcd45bb002e69ed85c61dba2753450e26b448b7df1481e24d"
     },
     {
       "path": "docs/apply-v1.0.1-update.md",
@@ -162,39 +162,44 @@
       "sha256": "84e72e7e2be8f69055b78e4014a3a903e641c207ecc709e3315336d17cc86f8f"
     },
     {
+      "path": "docs/apply-v1.0.3-update.md",
+      "size": 2641,
+      "sha256": "45c029430ad66bb68e303c07fe7e31b13b0dcced969a0d6a2f1e87cb2fd596db"
+    },
+    {
       "path": "docs/github-publish-guide.md",
       "size": 3028,
-      "sha256": "b79f0bfebea9dbf000bfe2f922cae07ff707f8d8d1a74039e1e72e140f013169"
+      "sha256": "83f1d0aef3d7e96dd694c62eead7ac243b9fcd107b8f62d1f2ebff502b008b7e"
     },
     {
       "path": "docs/openai-plugin-install.md",
       "size": 3338,
-      "sha256": "38987527a82dd9d63d7b00dc30b5448a7bed17d652435f2db4f5691dcceaf46e"
+      "sha256": "97680b74e29c8879d31863a6f9e8d911c950a85e64a9a17452bb896866778a46"
     },
     {
       "path": "docs/packaging-troubleshooting.md",
-      "size": 4635,
-      "sha256": "2a826f2200033026f7f8b7b775c51ce2ce9afe5dc88d37e529fb5d0ec4b634a3"
+      "size": 5281,
+      "sha256": "866e8f2481f677595031852dd7db64d1a1c20c11ac80e3e927c79db8d13cde78"
     },
     {
       "path": "docs/release-checklist.md",
       "size": 2610,
-      "sha256": "18d3293d0d984ed82b1e3e0aec2689a56c229c19b4849e018e5b14ccbf48d50c"
+      "sha256": "a55eb20ae99c1876d6ace794d0be86b725b1b5cda1dafe63fcdbf65ac67caf63"
     },
     {
       "path": "docs/reviewer-checklist.md",
       "size": 3556,
-      "sha256": "34cb03f509342e59bd812dfdf3841935d319da8c6fc84f7be2ca2fc8e38e1b01"
+      "sha256": "f3eaf508a799227c4ef0b682a90a9a919aee478e49c2af694b6906b09d33ce37"
     },
     {
       "path": "docs/reviewer-feedback-template.md",
       "size": 1047,
-      "sha256": "ae9512b45a299302b6c61f81fe49ad314ace978e64e63555b82d20e106f57827"
+      "sha256": "9b4cbe786f174d6540bc182344d2e17890d85eb47112c623a7ece7c9dafa7e79"
     },
     {
       "path": "plugin.json",
       "size": 1935,
-      "sha256": "f0c258ff194bd2f70c7e03e2196602cda7a24a1a3c8ea50a089fdb9825fb1d26"
+      "sha256": "0ea7c0fbe80b40e788b29ffb86da179eadb34318440f2e6f8cd7e20c7d3f0383"
     },
     {
       "path": "scripts/build_plugin_zip.py",
@@ -213,8 +218,8 @@
     },
     {
       "path": "scripts/package_utils.py",
-      "size": 9372,
-      "sha256": "fdebc6e4d82fb6eba2006066517132806028e978d5accaebd3ffee29a7ea2d02"
+      "size": 9802,
+      "sha256": "a013e8a526dea6aa655de92431375fd2842daf9c29c7827d143a552f575a7de6"
     },
     {
       "path": "scripts/update_package_manifest.py",
@@ -229,7 +234,7 @@
     {
       "path": "scripts/validate_repository.py",
       "size": 7923,
-      "sha256": "b4fffa71f40d6bfc20bd924392e5e716c77050489e6d06a3d641074b702331f8"
+      "sha256": "965b5d1586049381e2be4d7576faa4d4c6f99f4ce72ef3e18251c79f10be792c"
     },
     {
       "path": "skills/universal-ai-video-production/LICENSES/marketingskills-MIT.txt",
@@ -239,12 +244,12 @@
     {
       "path": "skills/universal-ai-video-production/NOTICE.md",
       "size": 400,
-      "sha256": "c8cde0574c5bb80cb63e8144effd8943f8dc3079905d49fdd6328663cf9ac684"
+      "sha256": "7aaade553d402fd90a73f7e40615e229e115e1ceea032a932527afbb47ae4a61"
     },
     {
       "path": "skills/universal-ai-video-production/SKILL.md",
       "size": 15891,
-      "sha256": "05c8395f9840487052953b3aa7ad7bda0afb4139d50025823b6198316f0eb7de"
+      "sha256": "54e2030bdcf01154bf376a509e32add36fa482702db8cf85ce54d96dd21fb805"
     },
     {
       "path": "skills/universal-ai-video-production/agents/openai.yaml",
@@ -269,7 +274,7 @@
     {
       "path": "skills/universal-ai-video-production/evals/evals.json",
       "size": 6242,
-      "sha256": "51ee9df6d72f8bbe95dc3b8e0567888344c0a7ce2d58c0e9499ac8adb65a093f"
+      "sha256": "267b7f81d06d6beb99576939b41d9417298e4e7139ec4c2ff2d20ed1db70baf4"
     },
     {
       "path": "skills/universal-ai-video-production/references/ai-video-assets.md",
@@ -428,13 +433,13 @@
     },
     {
       "path": "tests/test_packages.py",
-      "size": 7063,
-      "sha256": "b7415a782b5ed416eabfe885c0d92157c885c0fcdfbe26776faf7e49eb095d3b"
+      "size": 9080,
+      "sha256": "fc7d4abaac66c7629cd5027178d47ac86f41e905777dba19f61b636130ffd665"
     },
     {
       "path": "tests/test_repository.py",
       "size": 5414,
-      "sha256": "60dc6f21b33b70818b4dff25d1c60e2bf63a57acc929e2dd5bc4b3ecb1bb366b"
+      "sha256": "23bd4b9046e0e97c759ff13179e79ce99b6a76c358faa0fc33c505f3cff75a53"
     }
   ]
 }

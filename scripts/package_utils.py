@@ -92,14 +92,19 @@ def validate_archive(path, kind, *, expected_version=VERSION, compare_source=Fal
             files = {}
             normalized = set()
             for info in z.infolist():
-                name = info.filename
-                clean = name.rstrip("/")
+                # ZipInfo.filename is normalized by Python on Windows and truncates
+                # NUL bytes on all platforms. Validate the original central-directory
+                # name so unsafe raw paths cannot become apparently safe after parsing.
+                name = info.orig_filename
+                clean = name[:-1] if name.endswith("/") else name
                 parts = clean.split("/")
                 if not clean or "\\" in name or name.startswith("/") or any(
                     not p or p in {".", ".."} or ":" in p or any(ord(c)<32 for c in p)
                     for p in parts
                 ):
                     raise PackageError(f"Unsafe archive path: {name!r}")
+                if name != info.filename:
+                    raise PackageError(f"Unsafe archive path: {name!r} (normalized by ZIP reader)")
                 key = clean.casefold()
                 if key in normalized:
                     raise PackageError(f"Duplicate or case-conflicting path: {name}")

@@ -2,6 +2,14 @@
 
 All notable changes to this project are documented here.
 
+## [1.0.3] — 2026-12-16
+
+- Fix the failing Windows CI regression test: Python's ZIP writer normalizes backslashes before storing string filenames on Windows.
+- Validate original central-directory filenames, before platform-specific normalization or NUL truncation, and reject unsafe raw paths.
+- Generate intentionally malformed ZIP fixtures with raw filenames and exercise Windows normalization on all CI hosts.
+- Keep the original video-production skill content and packaging profiles unchanged except for release metadata.
+- Retain the Linux/Windows CI matrix; the native Windows GitHub Actions rerun and actual host-plugin import remain manual verification gates.
+
 ## [1.0.2] — 2026-12-16
 
 - Kept the production workflow and all five operating modes intact; updated release metadata only within the skill.

@@ -16,8 +16,8 @@ Requirements: Python 3.10 or later. No third-party Python packages are required 
 python scripts/validate_repository.py
 python -m unittest discover -s tests -v
 python scripts/build_release.py
-python scripts/validate_package.py dist/universal-ai-video-production-plugin-1.0.2.zip --kind plugin --compare-source
-python scripts/validate_package.py dist/universal-ai-video-production-skill-1.0.2.zip --kind skill --compare-source
+python scripts/validate_package.py dist/universal-ai-video-production-plugin-1.0.3.zip --kind plugin --compare-source
+python scripts/validate_package.py dist/universal-ai-video-production-skill-1.0.3.zip --kind skill --compare-source
 ```
 
 These are local structural tests, not the real ChatGPT or Claude installation tests. Complete the manual import checklist in [docs/packaging-troubleshooting.md](docs/packaging-troubleshooting.md).

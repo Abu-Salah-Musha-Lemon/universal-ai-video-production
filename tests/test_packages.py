@@ -8,6 +8,8 @@ import sys
 import tempfile
 import unittest
 import warnings
+import zipfile
+from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
 sys.path.insert(0, str(ROOT / "scripts"))
@@ -89,10 +91,49 @@ class PackageTests(unittest.TestCase):
         with self.assertRaises(PackageError):
             validate_archive(self.variant("invalid-json.zip", {"plugin.json": "not json"}), "plugin")
 
+    @staticmethod
+    def raw_entry(name):
+        # ZipInfo.__init__ normalizes backslashes on Windows and strips NUL
+        # on all platforms. Deliberately preserve the original bytes so this
+        # fixture tests the validator, rather than the ZIP writer sanitizer.
+        info = ZipInfo(name)
+        info.filename = name
+        return info
+
     def test_reject_path_traversal_absolute_and_backslash(self):
         for i, n in enumerate(["../evil.py", "/absolute.txt", "skills\\evil.txt", "C:/file"]):
-            with self.subTest(path=n), self.assertRaisesRegex(PackageError, "Unsafe archive path"):
-                validate_archive(self.variant(f"unsafe{i}.zip", extra=[(n, b"x")]), "plugin")
+            path = self.variant(f"unsafe{i}.zip", extra=[(self.raw_entry(n), b"x")])
+            with self.subTest(path=n):
+                with ZipFile(path) as z:
+                    self.assertIn(n, [i.orig_filename for i in z.infolist()])
+                with self.assertRaisesRegex(PackageError, "Unsafe archive path"):
+                    validate_archive(path, "plugin")
+
+    def test_reject_raw_backslash_after_windows_normalization(self):
+        raw = "skills\\evil.txt"
+        path = self.variant("raw-backslash.zip", extra=[(self.raw_entry(raw), b"x")])
+        # CPython uses os.sep in ZipInfo; reproduce Windows normalization
+        # explicitly, including on the Linux CI runner.
+        with patch.object(zipfile.os, "sep", "\\"):
+            with ZipFile(path) as z:
+                entry = next(i for i in z.infolist() if i.orig_filename == raw)
+                self.assertEqual(entry.filename, "skills/evil.txt")
+            with self.assertRaisesRegex(PackageError, "Unsafe archive path"):
+                validate_archive(path, "plugin")
+
+    def test_reject_raw_nul_after_filename_truncation(self):
+        raw = "skills/evil.txt" + chr(0) + ".hidden"
+        path = self.variant("raw-nul.zip", extra=[(self.raw_entry(raw), b"x")])
+        with ZipFile(path) as z:
+            entry = next(i for i in z.infolist() if i.orig_filename == raw)
+            self.assertEqual(entry.filename, "skills/evil.txt")
+        with self.assertRaisesRegex(PackageError, "Unsafe archive path"):
+            validate_archive(path, "plugin")
+
+    def test_reject_multiple_trailing_slashes(self):
+        path = self.variant("double-slash.zip", extra=[(self.raw_entry("skills//"), b"")])
+        with self.assertRaisesRegex(PackageError, "Unsafe archive path"):
+            validate_archive(path, "plugin")
 
     def test_reject_duplicate_and_case_conflict(self):
         for i, n in enumerate(["plugin.json", "PLUGIN.JSON"]):

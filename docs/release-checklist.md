@@ -23,7 +23,7 @@ Complete this before publishing a public release or distributing an updated plug
 - [ ] Confirm that GitHub source archives are not advertised as installable ZIPs.
 - [ ] Confirm `.agents/plugins/marketplace.json` points to the intended repository/ref.
 - [ ] Check that no API keys, `.env` files, private user media, or client data are committed.
-- [ ] Check author and version metadata: Abu Salah Musha Lemon / 1.0.2.
+- [ ] Check author and version metadata: Abu Salah Musha Lemon / 1.0.3.
 
 ## Reviewer acceptance
 
@@ -37,7 +37,7 @@ Complete this before publishing a public release or distributing an updated plug
 2. Preserve hidden folders, including `.github/`, `.claude-plugin/`, and `.agents/`.
 3. Confirm the `main` branch contains root `plugin.json`, `skills/`, and the marketplace catalog.
 4. Wait for the GitHub Actions validation workflow to pass.
-5. After reviewer approval, create and push the tag `v1.0.2`.
+5. After reviewer approval, create and push the tag `v1.0.3`.
 6. The release workflow validates the tag, builds and attaches both ZIPs plus SHA-256 checksums. Confirm the named assets are available under Releases.
 
 **Important:** If rights to the Bengali reference board or source material cannot be confirmed, do not publish those files publicly. Remove or replace them with original material and update the notices before release.
