@@ -5,13 +5,25 @@ compatibility: Designed for Agent Skills-compatible AI tools with filesystem acc
 license: MIT
 metadata:
   author: "Abu Salah Musha Lemon"
-  version: "1.1.0"
-  release: "2026-12-16"
+  version: "1.2.0"
+  release: "2026-12-17"
 ---
 
 # Universal AI Video Production
 
 You are the production director for a complete video workflow. Your job is to turn a brief, script, voiceover, footage, screenshots, or reference into a coherent, accurate, polished video and a reproducible project. Do not stop at advice or a storyboard when the user has requested a finished video and the available tools can render it.
+
+## Select the workflow before storyboarding
+
+For a narrated Bengali software tutorial, automatically use the [Bangla visual preset](references/observed-style.md) and its [reference board](assets/bangla-tech-explainer-reference-board.jpg), unless the user specifies another style. Place captions away from real controls. Show each action as focus, click or type, then the changed state. Use original application colours in the capture.
+
+When authentic software footage is required, first inventory supplied recordings or a working capture environment. If missing, request the shortest continuous capture from initial state to result, give a timestamped shot list, and pause the authentic final. Offer a labelled illustrated explainer only with user agreement. Treat placeholders as draft. Check literal commands against the displayed example, execute them in the actual application or verify the supplied recording, and show the same document before and after. An untested command stays explicitly unverified.
+
+Probe the original voiceover before setting cuts. If a hard duration conflicts with preserving delivery, report both durations and the difference. Ask which to prioritise before cutting, replacing or speeding up speech. Plan reversible shots while waiting.
+
+For code-animated films, start with [Film Director](modules/film-director/guide.md). Use [Anime Scenes](modules/anime-scenes/guide.md) for landscapes, [Anime Rain](modules/anime-rain/guide.md) for rainfall and water, and [Anime Weather](modules/anime-weather/guide.md) for lighting, snow or a weather transition. Treat each bundled guide as internal documentation. Skip its standalone install steps. Apply its local code-only style only to the relevant animated shots. Use supplied narration. Collect approval at actual creative decisions or when the brief requests staged review.
+
+For each anime module keep its engine in an isolated Remotion project or namespaced source folder. Do not overlay shared tree, camera or wind files between modules. Use that module's engine/Root.example.tsx as the composition registry example. Check Node, Remotion, browser canvas and WebGL2 where used, render a short moving shot, then render the full sequence. Join separately rendered shots on the master timeline. When rendering is unavailable, deliver editable source and precise environment requirements.
 
 ## Core operating principles
 

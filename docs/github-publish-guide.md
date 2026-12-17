@@ -29,7 +29,7 @@ git tag v1.1.0
 git push origin refs/tags/v1.1.0
 ```
 
-The release workflow checks the tag against VERSION, runs tests, builds and attaches SHA256SUMS-1.1.0.txt and both `universal-ai-video-production-skill-1.1.0.zip` and `universal-ai-video-production-plugin-1.1.0.zip`.
+The release workflow checks the tag against VERSION, runs tests, builds and attaches SHA256SUMS-1.2.0.txt and both `universal-ai-video-production-skill-1.2.0.zip` and `universal-ai-video-production-plugin-1.2.0.zip`.
 
 ## Important upload detail
 

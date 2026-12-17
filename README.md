@@ -2,12 +2,16 @@
 
 **A multi-genre, AI-agent video production skill**  
 **Author:** Abu Salah Musha Lemon  
-**Version:** 1.1.0  
-**Release:** 16 December 2026
+**Version:** 1.2.0  
+**Release:** 17 December 2026
 
 Turn a brief, script, voiceover, footage, screenshots, or reference video into a planned, edited, rendered, and quality-checked video project—using the tools available to the AI agent.
 
 > This repository contains an agent skill and production guidance. It is not itself a video editor, rendering engine, model, API key, or subscription. Actual output depends on the AI platform, tools, file access, and rendering environment available at run time.
+
+## Version 1.2.0
+
+Bengali tutorials automatically use the explainer preset, authentic-capture checks and voiceover duration reconciliation. Code-animated films can use the bundled Code Frames director, landscape, rain and weather modules. Their dependencies run in the rendering environment. Build release assets with `python scripts/build_release.py`. Recheck host imports for this version.
 
 ## What it does
 
@@ -25,7 +29,7 @@ Turn a brief, script, voiceover, footage, screenshots, or reference video into a
 
 This repository now includes the portable Agent Plugins manifest at the repository root (`plugin.json`). The plugin is **skills-only**: it packages production instructions, references, templates, and QA helpers. It does not bundle a hosted renderer, video-generation model, or MCP server. Rendering depends on the tools available in the host environment.
 
-- **ChatGPT web:** download the `universal-ai-video-production-plugin-1.1.0.zip` asset from [GitHub Releases](https://github.com/Abu-Salah-Musha-Lemon/universal-ai-video-production/releases), then use Plugins → Add ZIP file when that option is available. Importing a ZIP creates a copy and does not automatically sync later GitHub changes.
+- **ChatGPT web:** download the `universal-ai-video-production-plugin-1.2.0.zip` asset from [GitHub Releases](https://github.com/Abu-Salah-Musha-Lemon/universal-ai-video-production/releases), then use Plugins → Add ZIP file when that option is available. Importing a ZIP creates a copy and does not automatically sync later GitHub changes.
 - **ChatGPT desktop / Codex with marketplace support:** this repository includes `.agents/plugins/marketplace.json`. Add the GitHub marketplace with `codex plugin marketplace add Abu-Salah-Musha-Lemon/universal-ai-video-production --ref main`, then restart the desktop app and install the plugin from the Plugins Directory.
 - **Claude Code:** continue using `.claude-plugin/plugin.json` and the skill folder.
 - **Claude.ai / other Agent Skills hosts:** use the standalone skill ZIP or the documented skill-folder installation.
@@ -34,9 +38,9 @@ This repository now includes the portable Agent Plugins manifest at the reposito
 
 | ZIP from GitHub Releases → Assets | Intended use |
 |---|---|
-| [Portable Plugin ZIP](https://github.com/Abu-Salah-Musha-Lemon/universal-ai-video-production/releases/download/v1.1.0/universal-ai-video-production-plugin-1.1.0.zip) | ChatGPT web (Add ZIP file); try the same package in Claude where supported |
-| [Standalone Skill ZIP](https://github.com/Abu-Salah-Musha-Lemon/universal-ai-video-production/releases/download/v1.1.0/universal-ai-video-production-skill-1.1.0.zip) | Claude custom Skills and other Agent Skills hosts |
-| `SHA256SUMS-1.1.0.txt` | Verify the downloaded assets |
+| [Portable Plugin ZIP](https://github.com/Abu-Salah-Musha-Lemon/universal-ai-video-production/releases/download/v1.2.0/universal-ai-video-production-plugin-1.2.0.zip) | ChatGPT web (Add ZIP file); try the same package in Claude where supported |
+| [Standalone Skill ZIP](https://github.com/Abu-Salah-Musha-Lemon/universal-ai-video-production/releases/download/v1.2.0/universal-ai-video-production-skill-1.2.0.zip) | Claude custom Skills and other Agent Skills hosts |
+| `SHA256SUMS-1.2.0.txt` | Verify the downloaded assets |
 
 **Do not upload GitHub's Code → Download ZIP or the automatically generated Source code (zip) to ChatGPT's plugin importer.** GitHub adds an enclosing directory; an installable portable plugin needs `plugin.json` and `skills/` at its ZIP root. Use the named Release asset instead. The owner confirmed that the v1.0.1 portable Plugin Package installed in both ChatGPT and Claude; the owner also verified v1.0.3 directly from the README Portable Plugin ZIP link in ChatGPT and Claude; v1.1.0 keeps that layout. Re-test v1.1.0 imports before release.
 

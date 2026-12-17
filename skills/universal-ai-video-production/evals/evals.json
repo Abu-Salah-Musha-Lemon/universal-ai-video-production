@@ -1,6 +1,6 @@
 {
   "skill_name": "universal-ai-video-production",
-  "version": "1.1.0",
+  "version": "1.2.0",
   "evals": [
     {
       "id": 1,
@@ -213,6 +213,27 @@
         "Checks Bengali conjuncts and clipping",
         "Intentional motion hierarchy",
         "Readability and data accuracy checked"
+      ]
+    },
+    {
+      "id": 21,
+      "prompt": "বাংলা Word টিউটোরিয়াল। ৩৮ সেকেন্ড, ৪৬.৫৫ সেকেন্ডের অডিও অপরিবর্তিত রাখুন। আসল Word দেখান।",
+      "expected_output": "Select Bengali tutorial style, request duration decision and source capture before an authentic final.",
+      "assertions": [
+        "Report 8.55 seconds difference",
+        "Show the exact input and actual result",
+        "Do not publish a simulated replacement or placeholder"
+      ]
+    },
+    {
+      "id": 22,
+      "prompt": "Make a code-animated rainy forest pond film with dusk lighting.",
+      "expected_output": "Direct the film and render a short motion test with the available modules.",
+      "assertions": [
+        "Load Film Director and Rain",
+        "Select Scenes or Weather only if the shot needs them",
+        "Keep overlapping engine paths isolated",
+        "Report actual renderer and exported frames"
       ]
     }
   ]

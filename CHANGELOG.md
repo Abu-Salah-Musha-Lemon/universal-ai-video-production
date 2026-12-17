@@ -1,5 +1,9 @@
 # Changelog
 
+## 1.2.0 — 2026-12-17
+
+Integrated four MIT Code Frames modules, automatic Bengali tutorial routing, command validation and audio-duration conflict handling.
+
 All notable changes to this project are documented here.
 
 ## [1.1.0] — 2026-12-16
