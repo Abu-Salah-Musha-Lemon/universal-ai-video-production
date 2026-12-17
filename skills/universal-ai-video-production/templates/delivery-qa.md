@@ -41,3 +41,13 @@
 
 ## Disclosures / remaining work
 - 
+
+## v1.1.0 evidence fields
+
+- Timing source; expected versus actual decoded frames, duration and dimensions.
+- Actual motion categories/frame coverage; any mismatch between requested moving footage and animated still use.
+- Caption timing source, structural result and word-emphasis limitation; full-resolution Bengali proof and mobile crop checks.
+- Technical QA report path and selected-frame index; audio measured/listened status separately.
+- Timestamped defect log: issue, evidence, severity, fix, revised export and retest result.
+- Rendered event checks and unimplemented timeline events/graphics.
+- Final subjective playback approval (or explicitly unavailable).

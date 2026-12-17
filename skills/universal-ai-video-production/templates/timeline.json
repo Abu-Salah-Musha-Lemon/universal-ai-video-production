@@ -1,0 +1,33 @@
+{
+  "fps": 30,
+  "width": 1080,
+  "height": 1920,
+  "duration_frames": 120,
+  "timing_source": "estimated",
+  "requires_native_motion": false,
+  "voiceover": null,
+  "scenes": [
+    {
+      "id": "shot-001",
+      "start_frame": 0,
+      "end_frame": 60,
+      "visual_intent": "Establish the setting with a restrained still-image push",
+      "motion_type": "animated_still",
+      "fit": "contain",
+      "transition": "cut",
+      "asset": {"type": "image", "path": "assets/establish.png"},
+      "events": [{"at_frame": 15, "label": "Focus reveal", "anchor_source": "not_applicable"}]
+    },
+    {
+      "id": "shot-002",
+      "start_frame": 60,
+      "end_frame": 120,
+      "visual_intent": "Show the action or result using footage",
+      "motion_type": "native_video",
+      "fit": "contain",
+      "transition": "cut",
+      "asset": {"type": "video", "path": "assets/result.mp4", "source_start_ms": 0},
+      "events": []
+    }
+  ]
+}

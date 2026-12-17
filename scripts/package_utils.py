@@ -153,6 +153,10 @@ def validate_archive(path, kind, *, expected_version=VERSION, compare_source=Fal
             required = {"NOTICE.md", "LICENSES/marketingskills-MIT.txt", "agents/openai.yaml",
                         "evals/evals.json", "scripts/media_qa.py", "references/production-pipeline.md",
                         "templates/storyboard.csv"}
+            if re.fullmatch(r"\d+\.\d+\.\d+", expected_version) and tuple(map(int, expected_version.split("."))) >= (1, 1, 0):
+                required.update({"templates/timeline.json", "scripts/timeline_qa.py",
+                                 "scripts/render_assembly.py", "references/audio-first-timeline.md",
+                                 "references/cinematic-direction.md"})
             missing = {f"{prefix}/{n}" for n in required} - names
             if missing:
                 raise PackageError(f"Required skill files missing: {sorted(missing)}")

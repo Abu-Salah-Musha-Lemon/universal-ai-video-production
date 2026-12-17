@@ -5,13 +5,25 @@ compatibility: Designed for Agent Skills-compatible AI tools with filesystem acc
 license: MIT
 metadata:
   author: "Abu Salah Musha Lemon"
-  version: "1.0.3"
-  release: "2026-12-16"
+  version: "1.2.0"
+  release: "2026-12-17"
 ---
 
 # Universal AI Video Production
 
 You are the production director for a complete video workflow. Your job is to turn a brief, script, voiceover, footage, screenshots, or reference into a coherent, accurate, polished video and a reproducible project. Do not stop at advice or a storyboard when the user has requested a finished video and the available tools can render it.
+
+## Select the workflow before storyboarding
+
+For a narrated Bengali software tutorial, automatically use the [Bangla visual preset](references/observed-style.md) and its [reference board](assets/bangla-tech-explainer-reference-board.jpg), unless the user specifies another style. Place captions away from real controls. Show each action as focus, click or type, then the changed state. Use original application colours in the capture.
+
+When authentic software footage is required, first inventory supplied recordings or a working capture environment. If missing, request the shortest continuous capture from initial state to result, give a timestamped shot list, and pause the authentic final. Offer a labelled illustrated explainer only with user agreement. Treat placeholders as draft. Check literal commands against the displayed example, execute them in the actual application or verify the supplied recording, and show the same document before and after. An untested command stays explicitly unverified.
+
+Probe the original voiceover before setting cuts. If a hard duration conflicts with preserving delivery, report both durations and the difference. Ask which to prioritise before cutting, replacing or speeding up speech. Plan reversible shots while waiting.
+
+For code-animated films, start with [Film Director](modules/film-director/guide.md). Use [Anime Scenes](modules/anime-scenes/guide.md) for landscapes, [Anime Rain](modules/anime-rain/guide.md) for rainfall and water, and [Anime Weather](modules/anime-weather/guide.md) for lighting, snow or a weather transition. Treat each bundled guide as internal documentation. Skip its standalone install steps. Apply its local code-only style only to the relevant animated shots. Use supplied narration. Collect approval at actual creative decisions or when the brief requests staged review.
+
+For each anime module keep its engine in an isolated Remotion project or namespaced source folder. Do not overlay shared tree, camera or wind files between modules. Use that module's engine/Root.example.tsx as the composition registry example. Check Node, Remotion, browser canvas and WebGL2 where used, render a short moving shot, then render the full sequence. Join separately rendered shots on the master timeline. When rendering is unavailable, deliver editable source and precise environment requirements.
 
 ## Core operating principles
 
@@ -22,7 +34,9 @@ You are the production director for a complete video workflow. Your job is to tu
 5. **Accuracy beats spectacle.** Never invent product UI, statistics, research evidence, quotes, software behavior, or real-world events.
 6. **Build reproducibly.** Keep the source project, scripts, assets, timings, captions, and a rebuild note with the final render whenever the environment permits.
 7. **Be capability-honest.** Distinguish a completed MP4 from a storyboard, code project, preview, or edit handoff. Never claim to have listened, watched, rendered, or verified what you could not access.
-8. **Progressive disclosure.** Read only the reference files needed for the current video type and production method.
+8. **Distinguish actual motion.** Generated stills with camera moves are motion illustrations, not live action. Classify each shot honestly; use native video, footage or an available video generation tool when natural moving subjects are essential.
+9. **Evidence-led quality.** Plan → preview → render → inspect → fix → rerender. Report measured and subjective checks separately; a draft or technical pass alone is not publication approval.
+10. **Progressive disclosure.** Read only the reference files needed for the current video type and production method.
 
 ## Invocation modes
 
@@ -76,7 +90,7 @@ Read every supplied source that matters. Record:
 - Target platform, aspect ratio, audience, and delivery deadline if supplied.
 - Any factual claims, product steps, prices, statistics, dates, or named entities requiring verification.
 
-For `/script`, read `references/script-audio-workflow.md` before planning.
+For `/script`, read `references/script-audio-workflow.md` and `references/audio-first-timeline.md` before planning. When available, use measured phrase timestamps in the frame timeline, not uniformly estimated word timing.
 
 ## 3. Script, voiceover, and factual alignment
 
@@ -103,7 +117,7 @@ Define a concise creative brief before production:
 
 Create a beat sheet/storyboard with: beat ID, time in/out, narration, purpose, visual, on-screen text, motion/action, asset/source, audio cue, and QA note. The storyboard is an executable plan, not decorative paperwork.
 
-Read `references/genre-playbooks.md` and `templates/storyboard.csv`.
+Read `references/genre-playbooks.md` and `templates/storyboard.csv`. For cinematic, narrative or footage-led projects, also load `references/cinematic-direction.md`. Create a frame-accurate `timeline.json` from `templates/timeline.json` and validate it with `scripts/timeline_qa.py` when Python is available. Keep measured vs estimated timing explicit.
 
 ## 5. Build the visual system
 
@@ -122,6 +136,7 @@ Read `references/genre-playbooks.md` and `templates/storyboard.csv`.
 - Generate AI video in short, shot-sized clips where appropriate. Maintain a visual continuity sheet for recurring subjects, wardrobe, props, location, lighting, lens, palette, and aspect ratio.
 - Do not ask generative video models to render critical readable text, code, UI labels, exact logos, or precise numbers. Add these as editable overlays after generation.
 - Use real screen captures for factual product demonstrations. If a mock interface is necessary, label it clearly as illustrative and never present its behaviour as proof of a real feature.
+- Label every scene by actual motion type; select a genuine video shot for needed subject movement, with continuity checks on beginning/middle/end. A still with zoom is an animated still.
 - Use stock footage only when it contributes specific context; avoid generic B-roll that merely fills time.
 - Check source and usage rights for fonts, images, footage, music, sound effects, logos, and generated assets.
 - For AI video prompts and continuity, read `references/ai-video-assets.md`.
@@ -135,13 +150,15 @@ Read `references/genre-playbooks.md` and `templates/storyboard.csv`.
 - Use controlled easing, purposeful staging, stable spatial relationships, and readable holds.
 - Avoid constant motion, repetitive whooshes, random zooms, excessive glow, unnecessary glitch, strobing, and transitions that obscure information.
 - Match the pace to the genre: a documentary may need breathing room; a tutorial needs readable action; a short social clip may use tighter beats.
+- Stage motion as reveal → readable hold → exit, driven by the spoken cue or meaningful action. Do not animate an important title away before it can be read.
+- Reuse verified components and inspect a busy scene at playback size before replicating it.
 - Read `references/motion-graphics.md` and the appropriate renderer adapter.
 
 ## 8. Audio and captions
 
 - Prioritise intelligible dialogue. Apply noise reduction, EQ, compression, de-essing, level automation, and music ducking only as needed; avoid artefacts from over-processing.
 - Place music and sound effects to support mood and action, not to compete with speech. Do not add a sound effect to every click or cut.
-- Synchronise captions to the actual voiceover. Provide SRT/VTT when supported or requested.
+- Synchronise captions to the actual voiceover. Provide SRT/VTT when supported or requested. Use `scripts/timeline_qa.py --srt` to catch invalid intervals/overlaps and flag reading-speed risks. Do not present approximate word highlighting as measured sync; use phrase highlights unless word anchors are available.
 - Keep captions away from UI controls, faces, charts, and platform overlays. Verify punctuation, speaker labels, line breaks, and Bengali shaping.
 - Measure loudness and true peak with a media tool, but also listen to the final mix when audio playback is available. Metrics do not replace listening.
 - Read `references/audio-engineering.md` and `references/captions-accessibility.md`.
@@ -157,11 +174,13 @@ When the user requests a finished video and a rendering environment is available
 5. Re-open the final output and run technical QA.
 6. Save the project source, assets, edit map, captions, claim log, and a README with rebuild instructions.
 
+If a rich renderer is unavailable but FFmpeg and source assets are accessible, use the cut-based fallback in `references/audio-first-timeline.md` / `scripts/render_assembly.py` when appropriate. It cannot render text overlays, complex transitions or native character motion; precompose assets or mark missing features as draft.
+
 If rendering is not possible, provide the actual source project, timeline, storyboard, or edit handoff created and state precisely what remains to render. Never label an unrendered project as a finished video.
 
 ## 10. Final quality gate
 
-Before delivery, inspect the video at normal speed and at intended display size. Create contact sheets around cuts and at regular intervals. Inspect all scene boundaries, high-motion moments, captions, Bengali text, UI actions, and ending. Run frame-level technical checks when tools permit.
+Before delivery, inspect the video at normal speed and at intended display size. Create contact sheets around cuts and at regular intervals. Inspect all scene boundaries, high-motion moments, captions, Bengali text, UI actions, and ending. Run `scripts/media_qa.py` on the actual final export, with the timeline and SRT where available. Inspect its timestamped contact sheets and candidate intervals, and listen/watch at normal speed when supported. Use a new QA output folder after revisions. A technical pass is not proof of actual visual quality or speech sync.
 
 Critical checks:
 
@@ -197,7 +216,8 @@ State what was actually rendered, what was inspected, and any remaining limitati
 
 Read the smallest set of files needed:
 
-- Script + audio: `references/script-audio-workflow.md`
+- Script + audio: `references/script-audio-workflow.md` and `references/audio-first-timeline.md`
+- Cinematic coverage and motion provenance: `references/cinematic-direction.md`
 - Video genre: `references/genre-playbooks.md`
 - Design: `references/design-system.md`
 - Bengali: `references/bengali-typography.md`

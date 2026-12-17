@@ -1,6 +1,18 @@
 # Changelog
 
+## 1.2.0 — 2026-12-17
+
+Integrated four MIT Code Frames modules, automatic Bengali tutorial routing, command validation and audio-duration conflict handling.
+
 All notable changes to this project are documented here.
+
+## [1.1.0] — 2026-12-16
+
+- Upgrade audio-first beat and frame planning, visual intent, genuine motion classification, cinematic coverage, motion-graphics animation, mobile readability, caption timing, and iterative QA.
+- Add an executable timeline/SRT validator and a local FFmpeg cut-based fallback renderer with fit/crop checks, restrained still motion, exact frame-count verification and original narration preservation.
+- Expand media QA to distinguish measured, failed, skipped and candidate conditions and issue machine-readable findings.
+- Add regression tests and a reproducible synthetic rendering benchmark. Retain portable packaging layout and the Windows CI security fixes.
+- Verify the prior v1.0.3 installation based on the owner's ChatGPT and Claude screenshots/report; live installs of v1.1.0 remain a separate acceptance gate.
 
 ## [1.0.3] — 2026-12-16
 

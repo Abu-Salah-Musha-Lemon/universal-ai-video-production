@@ -35,3 +35,7 @@ This project combines and adapts the following supplied materials. Attribution a
 Names such as Remotion, Hyperframes, FFmpeg, Claude, ChatGPT, Runway, Veo, and other products are used only to identify tools or workflows. Their names and marks remain the property of their respective owners. This project is not affiliated with or endorsed by those providers.
 
 No rights to third-party footage, music, fonts, logos, faces, voices, APIs, or model outputs are granted by this repository. Verify current provider terms and asset licences before publication or commercial use.
+
+## Code Frames modules
+
+Copyright (c) 2026 Code Frames. Film Director, Anime Scenes, Anime Rain and Anime Weather retain their MIT LICENSE in each module directory. Internal guide filenames and references were adapted for single-skill discovery.

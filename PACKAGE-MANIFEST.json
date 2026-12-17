@@ -1,7 +1,7 @@
 {
   "name": "Universal AI Video Production",
   "author": "Abu Salah Musha Lemon",
-  "version": "1.0.3",
+  "version": "1.2.0",
   "release_date": "2026-12-15",
   "skill_path": "skills/universal-ai-video-production",
   "source_archives": [
@@ -19,7 +19,7 @@
     }
   ],
   "sample_video_review": "skills/universal-ai-video-production/references/sample-video-review.md",
-  "file_count": 84,
+  "file_count": 155,
   "files": [
     {
       "path": ".agents/plugins/marketplace.json",
@@ -29,7 +29,7 @@
     {
       "path": ".claude-plugin/plugin.json",
       "size": 264,
-      "sha256": "289576abe76ac9c5da99d82367df8539c0ea05ee8373bd2f6117362cf913c0a9"
+      "sha256": "4b6a1e9174c3db4c5b899da48a7a84f10a2729c3a38e16ee1f6036b6fd437103"
     },
     {
       "path": ".editorconfig",
@@ -58,13 +58,13 @@
     },
     {
       "path": ".github/workflows/ci.yml",
-      "size": 912,
-      "sha256": "40275e5e89c5b494e82148fdda18a7a5f9a5fce9a044746f9325f6486f10532f"
+      "size": 1073,
+      "sha256": "e4495975b5b0c4f30abb4bd9e2c71896f5b269b1f3ef57932c4365fa20f1d652"
     },
     {
       "path": ".github/workflows/release.yml",
-      "size": 2516,
-      "sha256": "e05845119ce0e268780d29d1436e8b1be6a7f73601ff8ac249d867e3c88d5d98"
+      "size": 2644,
+      "sha256": "39f0c6396cd836b4c4d4c073e40b86a8280313fe962ad6e92ab75e41eafab874"
     },
     {
       "path": ".gitignore",
@@ -78,13 +78,13 @@
     },
     {
       "path": "CHANGELOG.md",
-      "size": 3163,
-      "sha256": "fc8c97f7a4f7121d42b26d9dcd659e69cd41110628b09ba6ff87be9edb48a2fc"
+      "size": 4170,
+      "sha256": "ac5b63a9192d3cebabc5fb36026e3ca526db2c40d66055947f4c5a65ab5deec0"
     },
     {
       "path": "CITATION.cff",
       "size": 287,
-      "sha256": "aaa4fb450f9389ae30d10a298bbf2268d5dfffc38646d36f89b99abd719c7ba5"
+      "sha256": "0606504f73efb284f4793a1b0a8ca610fa165a1618391624fc2eae6d6339faa3"
     },
     {
       "path": "CODE_OF_CONDUCT.md",
@@ -98,8 +98,8 @@
     },
     {
       "path": "INSTALL.md",
-      "size": 5450,
-      "sha256": "92bd21d017a2533a2afa936eaef5506dc0304c8166a1e8d51be96cf8dabb3433"
+      "size": 5581,
+      "sha256": "d676ca284519b2355e057bbde47334c0ba4588377b95ac6fb52df44c2579176f"
     },
     {
       "path": "LICENSE",
@@ -109,12 +109,12 @@
     {
       "path": "NOTICE.md",
       "size": 777,
-      "sha256": "379bc563944343315d43418e2a2947c7f7e56fd037b35bec99426f9025a63cdb"
+      "sha256": "8f7490dc3c70c7ca21468f9c7c340507dd565649f5efffdb0dd09c847e779414"
     },
     {
       "path": "README.md",
-      "size": 10688,
-      "sha256": "eb01fe581ece263b4250fc5fc3ed7c6db9d9d8ba3a26919b0af4ea5a0ea299c6"
+      "size": 12235,
+      "sha256": "f2c64f589f26ea4aca9b6da7d792b212d39959e9f3b4f2391561d50551ddb514"
     },
     {
       "path": "SECURITY.md",
@@ -133,13 +133,13 @@
     },
     {
       "path": "TESTING.md",
-      "size": 3310,
-      "sha256": "efc0180143b6f3fef75dc4eaebf28413c2ce6d3202486863559187be6092285c"
+      "size": 4711,
+      "sha256": "6471f537d82564fcc4936a76a2cfd6a657656bfc71cfac90cd531f97dcf67cc5"
     },
     {
       "path": "THIRD_PARTY_NOTICES.md",
-      "size": 3005,
-      "sha256": "57210d14f41bfbe6a23f5b984d0e4016e02cd16d43dd4bd9685195be28ae208c"
+      "size": 3252,
+      "sha256": "87a530d8019ebef201363fe2f716b2979f299eeec5c1ce2e8333f95b23e586ea"
     },
     {
       "path": "UPSTREAMS.md",
@@ -149,7 +149,7 @@
     {
       "path": "VERSION",
       "size": 6,
-      "sha256": "f5e5c9534532840fcd45bb002e69ed85c61dba2753450e26b448b7df1481e24d"
+      "sha256": "1e5b51cde515396a9fa762909cf8ca6584ccc564b325d2eebeea76175fe95c4d"
     },
     {
       "path": "docs/apply-v1.0.1-update.md",
@@ -167,39 +167,49 @@
       "sha256": "45c029430ad66bb68e303c07fe7e31b13b0dcced969a0d6a2f1e87cb2fd596db"
     },
     {
+      "path": "docs/apply-v1.1.0-update.md",
+      "size": 2626,
+      "sha256": "2d38f84a55ae09722dfbd318dc3fd01e0a41cc95226aaad617e6f087fea5fd0f"
+    },
+    {
       "path": "docs/github-publish-guide.md",
-      "size": 3028,
-      "sha256": "83f1d0aef3d7e96dd694c62eead7ac243b9fcd107b8f62d1f2ebff502b008b7e"
+      "size": 3038,
+      "sha256": "c739fe31dea3749a4e012cb78029842925424d68cb9cc81da11e3d608226f5f4"
     },
     {
       "path": "docs/openai-plugin-install.md",
       "size": 3338,
-      "sha256": "97680b74e29c8879d31863a6f9e8d911c950a85e64a9a17452bb896866778a46"
+      "sha256": "f61527bb91f9ba3d0e5f0dfa11fde288966597f4c12ca46571e56245faf2e878"
     },
     {
       "path": "docs/packaging-troubleshooting.md",
-      "size": 5281,
-      "sha256": "866e8f2481f677595031852dd7db64d1a1c20c11ac80e3e927c79db8d13cde78"
+      "size": 5372,
+      "sha256": "1759c31841f84c8548aac5a2d26d286bcc4f72604ae796224a1e1110e34056ea"
     },
     {
       "path": "docs/release-checklist.md",
-      "size": 2610,
-      "sha256": "a55eb20ae99c1876d6ace794d0be86b725b1b5cda1dafe63fcdbf65ac67caf63"
+      "size": 2787,
+      "sha256": "2227ef417088fcffda1df212ccacbd08cd9fa751f72886c7bfb8a64edd168bd4"
     },
     {
       "path": "docs/reviewer-checklist.md",
       "size": 3556,
-      "sha256": "f3eaf508a799227c4ef0b682a90a9a919aee478e49c2af694b6906b09d33ce37"
+      "sha256": "1390e29a3d24f6656173468b1a933ea2d59ab83d7aec6feb5e61b80ac13b5b79"
     },
     {
       "path": "docs/reviewer-feedback-template.md",
       "size": 1047,
-      "sha256": "9b4cbe786f174d6540bc182344d2e17890d85eb47112c623a7ece7c9dafa7e79"
+      "sha256": "3c704f6d19536f56d9fe8b0ef41f6bec4e68087b5c45f63a887ed7eaabfb0e9b"
+    },
+    {
+      "path": "docs/verification-v1.1.0.md",
+      "size": 1379,
+      "sha256": "7697105324f13af7cd7aae3aee9c406914907fee733d58fb3bd408f64f18e3e5"
     },
     {
       "path": "plugin.json",
       "size": 1935,
-      "sha256": "0ea7c0fbe80b40e788b29ffb86da179eadb34318440f2e6f8cd7e20c7d3f0383"
+      "sha256": "5db31d29bd8d5b73d4da6d4a1bf711c78593eb16bc8ef982da019e6dd0dcc1c3"
     },
     {
       "path": "scripts/build_plugin_zip.py",
@@ -218,8 +228,8 @@
     },
     {
       "path": "scripts/package_utils.py",
-      "size": 9802,
-      "sha256": "a013e8a526dea6aa655de92431375fd2842daf9c29c7827d143a552f575a7de6"
+      "size": 10187,
+      "sha256": "5adbba46fd8aa641ffb6db02592051c1a6ca07398569b2477f568c266745fa22"
     },
     {
       "path": "scripts/update_package_manifest.py",
@@ -234,7 +244,7 @@
     {
       "path": "scripts/validate_repository.py",
       "size": 7923,
-      "sha256": "965b5d1586049381e2be4d7576faa4d4c6f99f4ce72ef3e18251c79f10be792c"
+      "sha256": "058fc6f40c1442240e0ac3c8b2a2270aea78170cd9f67e9c03a12ae16f93f7a8"
     },
     {
       "path": "skills/universal-ai-video-production/LICENSES/marketingskills-MIT.txt",
@@ -243,18 +253,18 @@
     },
     {
       "path": "skills/universal-ai-video-production/NOTICE.md",
-      "size": 400,
-      "sha256": "7aaade553d402fd90a73f7e40615e229e115e1ceea032a932527afbb47ae4a61"
+      "size": 647,
+      "sha256": "78e39d8cff42a16a1d5ebda89cb21126f64f66347eea1233fdfb9b0d64ae1d61"
     },
     {
       "path": "skills/universal-ai-video-production/SKILL.md",
-      "size": 15891,
-      "sha256": "54e2030bdcf01154bf376a509e32add36fa482702db8cf85ce54d96dd21fb805"
+      "size": 20524,
+      "sha256": "a98a688a9f5bca466d2e918021e605d018ef051b65a80bfda26e21f2951cca11"
     },
     {
       "path": "skills/universal-ai-video-production/agents/openai.yaml",
-      "size": 417,
-      "sha256": "2177b3c6a23f2d12a08408b0c13fcb36dd1b7063ecbedd885478337a1a3350dc"
+      "size": 469,
+      "sha256": "6d24792e096bce7d49d1e2aec6314bfa5ec013f1756783f3f2f2b35518a09471"
     },
     {
       "path": "skills/universal-ai-video-production/assets/bangla-tech-explainer-reference-board.jpg",
@@ -273,8 +283,323 @@
     },
     {
       "path": "skills/universal-ai-video-production/evals/evals.json",
-      "size": 6242,
-      "sha256": "267b7f81d06d6beb99576939b41d9417298e4e7139ec4c2ff2d20ed1db70baf4"
+      "size": 11651,
+      "sha256": "29a5010b5e570266057fc7e4a447b4e6b260767bd8aed4a3b64a4842ef029d54"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-rain/LICENSE",
+      "size": 1068,
+      "sha256": "6549d17192db6044b91909fac7659510367b56a13ff79b7ba3df51f00fdde369"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-rain/README.md",
+      "size": 2146,
+      "sha256": "e6ab541791e29ef3f0670a43e9a55d6fbf67168df71e06e8135481aedd0df276"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-rain/engine/Root.example.tsx",
+      "size": 1710,
+      "sha256": "58ad2f1810aed5809f88b41fdef6b444883a17d6beb1d344e219335d065a6d81"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-rain/engine/anime/hillside/clouds.ts",
+      "size": 7304,
+      "sha256": "1faf5e7fe6570d9b255c87d8b4bba42126a8004c3e78e82c505e9937522c45af"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-rain/engine/anime/hillside/grass.ts",
+      "size": 5654,
+      "sha256": "49b2750e74ebb72b1bcb830786d6eeb78c8d746ce4af3fbbff619896e2958777"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-rain/engine/anime/hillside/trees.ts",
+      "size": 13967,
+      "sha256": "edbecf9f46e681d2bc2637062c9cd3f1aaaa838ae884942cdf14cc4993684a2f"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-rain/engine/anime/hillside/wind.ts",
+      "size": 5695,
+      "sha256": "f71b2a19688c3ae87edbbf91a09f915765006f1e472b6823de549b962c4c6a37"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-rain/engine/anime/rain/PondScene.tsx",
+      "size": 1111,
+      "sha256": "12fa33533ef89ff7a9de409a3dc2481217ac4bccf2dd0181ada63a96ff3cee3c"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-rain/engine/anime/rain/RainScene.tsx",
+      "size": 1040,
+      "sha256": "b120669d0455866bc36981027d3ecd1f00ccf8b0fcb322715822a1e2855ea570"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-rain/engine/anime/rain/cam.ts",
+      "size": 4289,
+      "sha256": "dc8fbdf170a3c29180ee665ad3e1d13b841f1c8f9fa030344b9919e0b783c76f"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-rain/engine/anime/rain/cozy/compositeCozy.ts",
+      "size": 46548,
+      "sha256": "4e80479d986ad0ff786b2b40ca80c54d3cd4ce56294820be290a050ade426a58"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-rain/engine/anime/rain/cozy/paintCozy.ts",
+      "size": 78860,
+      "sha256": "8aa1e02e06b3f90533c75058d2eeda174791bdc166f37fc8b8f4ff072b8f4813"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-rain/engine/anime/rain/pond/pond.ts",
+      "size": 65936,
+      "sha256": "115fde906378eccfb914f9ca01a0a998718177b5485c9734a87e7e7a8241b3e7"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-rain/engine/anime/rain/rain.ts",
+      "size": 15441,
+      "sha256": "b0e21bd72fabec5500ad40682621aca04146b1b0564577b5f541573fd9478349"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-rain/engine/anime/tree/paintTree2.ts",
+      "size": 53947,
+      "sha256": "f9336a19e3c00e4755e3ced8ebc7349f0af7a8503cfb9ddc34fb350fa652affa"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-rain/engine/anime/tree/species.ts",
+      "size": 3932,
+      "sha256": "36cc121dd08764a4b4f227dc7ee555a47cce060a51c8212f529c57a44f8fa14f"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-rain/guide.md",
+      "size": 8699,
+      "sha256": "2911998b381eda6c3767d746fd594f034d84e80cf7aefea37b2a58d47bfe3bf0"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-scenes/LICENSE",
+      "size": 1068,
+      "sha256": "6549d17192db6044b91909fac7659510367b56a13ff79b7ba3df51f00fdde369"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-scenes/README.md",
+      "size": 1832,
+      "sha256": "d7e15be647bbe02a6bb54804abbcf1e544940c657880803bc180d3759508545e"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-scenes/anime-bushes/guide.md",
+      "size": 2094,
+      "sha256": "719b0767f26894009b27a6c9945f921469ab1e3ff79f978cd4cfc64bbed5f7ff"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-scenes/anime-clouds/guide.md",
+      "size": 3328,
+      "sha256": "0e47d2b2ff7a673ee887de4114ef02dcd92fb6b9b8bacc943c6410f6f0e76c88"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-scenes/anime-grass/guide.md",
+      "size": 3747,
+      "sha256": "42aadd81fdcd73ed87295b254021241dc16deeb162c2bb0c40d0cb62be96e345"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-scenes/anime-poles/guide.md",
+      "size": 2558,
+      "sha256": "1ac1418909c6b81cfaa6bc1e4de5c81f50132e192277cb5a56690a97ed640400"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-scenes/anime-trees/guide.md",
+      "size": 13843,
+      "sha256": "fe22055b3c7c5bea8861a2bfba52687eec5af910cff038c1fe05f6d3f48e8047"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-scenes/engine/Root.example.tsx",
+      "size": 1761,
+      "sha256": "a9e986d4e34fe508b68ea76bf7510f66d1da4f8cd7d330ebb534485bb53a9520"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-scenes/engine/anime/WindScene.tsx",
+      "size": 9196,
+      "sha256": "d73bfde6b73bc70429dfd8ecafd805f8993ebbb7f27a1c4d51a5a795670bede2"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-scenes/engine/anime/forest/Forest.tsx",
+      "size": 1289,
+      "sha256": "36b71926ec36e3074311338fa9ed03932e4b2fe1405f05ffae384c86f2a988d9"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-scenes/engine/anime/forest/meadowSet.ts",
+      "size": 15730,
+      "sha256": "49a3e02480e4f1d7b1f7724c4f9240d65d16f3e4713eb2284e2cbde2ab3627d0"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-scenes/engine/anime/forest/paintForest.ts",
+      "size": 61962,
+      "sha256": "8016d51cd88f985e0f1d0ce9ed456452f4da94fb94584474e588001c749cfe3e"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-scenes/engine/anime/hillside/Hillside.tsx",
+      "size": 1077,
+      "sha256": "936d09becb46ec63244314c9812a49f0b249c09af990467b50298675b91334a3"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-scenes/engine/anime/hillside/clouds.ts",
+      "size": 7304,
+      "sha256": "1faf5e7fe6570d9b255c87d8b4bba42126a8004c3e78e82c505e9937522c45af"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-scenes/engine/anime/hillside/grass.ts",
+      "size": 5654,
+      "sha256": "49b2750e74ebb72b1bcb830786d6eeb78c8d746ce4af3fbbff619896e2958777"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-scenes/engine/anime/hillside/hero.ts",
+      "size": 1935,
+      "sha256": "38dbb4d25260427db149ae6378833bf26c1c58e6f64faf80052ece3e9498b2c0"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-scenes/engine/anime/hillside/paintHillside.ts",
+      "size": 39114,
+      "sha256": "bc6d8c7e58b0eccca220b9043e0df5387c123f9bb92fba2fcdb4392c5f9c5e92"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-scenes/engine/anime/hillside/trees.ts",
+      "size": 13812,
+      "sha256": "522bc1fa50ee595cc69d56e60f1674b58c6b00827244f4843f5a405dc1ab74d4"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-scenes/engine/anime/hillside/wind.ts",
+      "size": 5335,
+      "sha256": "b41d2cf4656603636a2ce628ec14f115cafd7f7b42b5ca0c9ff8642dd9af49be"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-scenes/engine/anime/tree/TreeSpecies.tsx",
+      "size": 1518,
+      "sha256": "35aa989a4cda596f32f32f975cc2031a6d566d8f5bb10a40003c8b736b7e5e31"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-scenes/engine/anime/tree/paintTree2.ts",
+      "size": 53989,
+      "sha256": "8fbf3b5d1cfa0d25b4518fd1bd5c386494c98c0308e11c11ff2590e2d8daa77f"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-scenes/engine/anime/tree/species.ts",
+      "size": 3932,
+      "sha256": "36cc121dd08764a4b4f227dc7ee555a47cce060a51c8212f529c57a44f8fa14f"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-scenes/guide.md",
+      "size": 5802,
+      "sha256": "ddbac21c6811dec0c255f418d036dc387644c05ea1ccc22d96f6dfb7bc589715"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-weather/LICENSE",
+      "size": 1068,
+      "sha256": "6549d17192db6044b91909fac7659510367b56a13ff79b7ba3df51f00fdde369"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-weather/README.md",
+      "size": 2173,
+      "sha256": "7597886fbcc3798f770387453724b8c2c8acc512dbcb6e5c020f0f58f41381ef"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-weather/engine/Root.example.tsx",
+      "size": 2973,
+      "sha256": "d7d5c425c361d8691da43024f8b7744ba2987a6b2d7263c9ef3b4959a34fe9d5"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-weather/engine/anime/env/cloud.ts",
+      "size": 8977,
+      "sha256": "dec60dcb6fa6777d2ef2cabae05298a59a89b4633a096503a45c961422db874a"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-weather/engine/anime/env/rock.ts",
+      "size": 19630,
+      "sha256": "38877a22adee85ed4ef6b59b7fd8e10978844c299c1503fca2bf6f81fd6df4fa"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-weather/engine/anime/env/scatter.ts",
+      "size": 3546,
+      "sha256": "e14d376f031be6682c44aa1d166ce4c3298901a65683ccc3c1f3964a9a56a4bd"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-weather/engine/anime/env/terrain.ts",
+      "size": 3946,
+      "sha256": "03724d493f735ab866a79c59068d52884919ab2d242e1a484d41702cff390f20"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-weather/engine/anime/env/vegetation.ts",
+      "size": 14822,
+      "sha256": "54d2702979825de5a9afb5bbf0951a62fee407dd0b594a2433455804296235bc"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-weather/engine/anime/highland/Highland.tsx",
+      "size": 6168,
+      "sha256": "d8ccdf2676b88db6149bab95638787b8e62ce39964e1bf64f6f5e0189ef210b5"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-weather/engine/anime/highland/glPaint.ts",
+      "size": 25584,
+      "sha256": "0d89baa51b4e53676a88ed3ad0927d389e95a2d276f0fbf5d6d8ca144c6a5777"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-weather/engine/anime/highland/paintHighland.ts",
+      "size": 102798,
+      "sha256": "27a2710c729c00516e08a82b62c49cb4dac4a6ae8410e6b11cf60bd50fe9f9b4"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-weather/engine/anime/highland/weather.ts",
+      "size": 6742,
+      "sha256": "a7ff00cac233e192c062e669611ebccaea137b237ae8bf7033b379553c489129"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-weather/engine/anime/hillside/clouds.ts",
+      "size": 7304,
+      "sha256": "1faf5e7fe6570d9b255c87d8b4bba42126a8004c3e78e82c505e9937522c45af"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-weather/engine/anime/hillside/grass.ts",
+      "size": 5654,
+      "sha256": "49b2750e74ebb72b1bcb830786d6eeb78c8d746ce4af3fbbff619896e2958777"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-weather/engine/anime/hillside/trees.ts",
+      "size": 13967,
+      "sha256": "edbecf9f46e681d2bc2637062c9cd3f1aaaa838ae884942cdf14cc4993684a2f"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-weather/engine/anime/hillside/wind.ts",
+      "size": 5813,
+      "sha256": "034ab6a4fa284630aa53d44cd13da0cd2ed3452036e9e14f22a8064e14d6a47b"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-weather/engine/anime/tree/paintTree2.ts",
+      "size": 56989,
+      "sha256": "4adb26bd3d15e69ab76e343bfc225e3b344a69526bf902530c05b4e91c4819a4"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-weather/engine/anime/tree/species.ts",
+      "size": 3932,
+      "sha256": "36cc121dd08764a4b4f227dc7ee555a47cce060a51c8212f529c57a44f8fa14f"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/anime-weather/guide.md",
+      "size": 8495,
+      "sha256": "fc7c8ea02554db7f3092fa94f8d8b93064a58edc66e88ee7107e2e2f2bbf3ada"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/film-director/LICENSE",
+      "size": 1068,
+      "sha256": "6549d17192db6044b91909fac7659510367b56a13ff79b7ba3df51f00fdde369"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/film-director/README.md",
+      "size": 1179,
+      "sha256": "e554331a1f035b3bb571c75167a99adbcce7ea39ecae2e44e6c68add5159578d"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/film-director/guide.md",
+      "size": 8386,
+      "sha256": "40a1fe126a26f06fe2b3c04508f9d9667564967ffbf438a5b244dadd54ea283d"
+    },
+    {
+      "path": "skills/universal-ai-video-production/modules/film-director/references/review-checklist.md",
+      "size": 1479,
+      "sha256": "950ee6f4378586c48850c0e2d8944174876ede2e261f53b241af78d1ca04797f"
     },
     {
       "path": "skills/universal-ai-video-production/references/ai-video-assets.md",
@@ -283,18 +608,28 @@
     },
     {
       "path": "skills/universal-ai-video-production/references/audio-engineering.md",
-      "size": 2145,
-      "sha256": "9e859b6b409df345bf66e65b07d31c3f91886749e1fcea2b8ab004b479f9c280"
+      "size": 3340,
+      "sha256": "5a4f53a9e5894a0fb6b25c135dc360434e2913298d29c647e20baf81cfd22fd7"
+    },
+    {
+      "path": "skills/universal-ai-video-production/references/audio-first-timeline.md",
+      "size": 4884,
+      "sha256": "ce466816cd17306d2b7d56c79ae2ff622823f5e0f4b4f556c3a306e8976305f3"
     },
     {
       "path": "skills/universal-ai-video-production/references/bengali-typography.md",
-      "size": 2641,
-      "sha256": "ef16c8661ed132a421d932b7af51e6f5e081d5dd272596ae6219c447c2caaa70"
+      "size": 3598,
+      "sha256": "e1de8ed6fac10536ccd28271efaaca90cb2f9d98e189804e70d971f00254f538"
     },
     {
       "path": "skills/universal-ai-video-production/references/captions-accessibility.md",
       "size": 1100,
       "sha256": "dd99f8b4a884a19a0f88da1b9cae09306839201422e37ef6c1158aefc8e44868"
+    },
+    {
+      "path": "skills/universal-ai-video-production/references/cinematic-direction.md",
+      "size": 3589,
+      "sha256": "55996e7c52fed7e7d5308964959fc61d5a0503633897314f8ace9cab2beac47f"
     },
     {
       "path": "skills/universal-ai-video-production/references/design-system.md",
@@ -303,8 +638,8 @@
     },
     {
       "path": "skills/universal-ai-video-production/references/frame-by-frame-qa.md",
-      "size": 2750,
-      "sha256": "97da5efa6ee9fd4c58de86730a54763cb399475eb4e93c3e150af6f27d89a26f"
+      "size": 4433,
+      "sha256": "8fedcf20d6923801a8a4ea5e3fb02c3fc38e0583dd1434a69ec48b74ec3b93b4"
     },
     {
       "path": "skills/universal-ai-video-production/references/genre-playbooks.md",
@@ -318,8 +653,8 @@
     },
     {
       "path": "skills/universal-ai-video-production/references/motion-graphics.md",
-      "size": 2352,
-      "sha256": "be5335c3b5677e48d915a251270aaa8c83992d474c9229cd190e140b39553e4c"
+      "size": 3864,
+      "sha256": "c83ed7feb997194030e463069328de7a58946aba7ae8e41131f47538aac66e43"
     },
     {
       "path": "skills/universal-ai-video-production/references/observed-style.md",
@@ -383,13 +718,23 @@
     },
     {
       "path": "skills/universal-ai-video-production/scripts/media_qa.py",
-      "size": 5416,
-      "sha256": "d9a77aeffd73015fdeb39f60dbe7e12b150398cd1a6127dbde27fb408eba64b6"
+      "size": 13486,
+      "sha256": "7ecb0ba66d669f7df3adc6d867d3c7020d2c2662267bfcbe8918ffe1a9201659"
+    },
+    {
+      "path": "skills/universal-ai-video-production/scripts/render_assembly.py",
+      "size": 7668,
+      "sha256": "696840a84778dde19d879889e07137e3b17c558d120ef50e3c8934fec21059ff"
+    },
+    {
+      "path": "skills/universal-ai-video-production/scripts/timeline_qa.py",
+      "size": 11965,
+      "sha256": "428ac429ddc9357da03038aa36a3c368b2c61429615122898747ec5d98c21f71"
     },
     {
       "path": "skills/universal-ai-video-production/scripts/validate_skill.py",
-      "size": 3159,
-      "sha256": "497a77eac837a4fa14ff2d98447fb3efc84e6e3e2c3357a006bea3a648178082"
+      "size": 3392,
+      "sha256": "5bb7e73bebceae3530333c4a80d276f79c947b0c597b358c8ca4143a83482e43"
     },
     {
       "path": "skills/universal-ai-video-production/templates/asset-register.csv",
@@ -413,8 +758,8 @@
     },
     {
       "path": "skills/universal-ai-video-production/templates/delivery-qa.md",
-      "size": 1612,
-      "sha256": "00cfc3a4eb1bd75e32433e98e7f94fda20f8e7aea7abc44aee43d3cc26d5edf9"
+      "size": 2283,
+      "sha256": "8c26871d356d5b2cbbc5e18f6eb01c63f3ba16b874ec396fcb9ef616369a9219"
     },
     {
       "path": "skills/universal-ai-video-production/templates/edit-decision-list.csv",
@@ -432,14 +777,24 @@
       "sha256": "4de8e5590790537a753f4e5742e8c5c18618bd5320a30d88680674fef639ebd6"
     },
     {
+      "path": "skills/universal-ai-video-production/templates/timeline.json",
+      "size": 945,
+      "sha256": "fcf62bf7346fb569a4f6e5884b32977c6b1206b7eb006a77be19ca31294cbd6c"
+    },
+    {
       "path": "tests/test_packages.py",
       "size": 9080,
       "sha256": "fc7d4abaac66c7629cd5027178d47ac86f41e905777dba19f61b636130ffd665"
     },
     {
+      "path": "tests/test_production.py",
+      "size": 8550,
+      "sha256": "b2f622bb09bc91fff9a10d9b6fcf0fedd26ef91da4b0e89f205685c3caa8437c"
+    },
+    {
       "path": "tests/test_repository.py",
       "size": 5414,
-      "sha256": "23bd4b9046e0e97c759ff13179e79ce99b6a76c358faa0fc33c505f3cff75a53"
+      "sha256": "e0ba0efe11fb0ab4784a9d3b10c74e771e5d668afab9ee03e91ed673f16734b5"
     }
   ]
 }

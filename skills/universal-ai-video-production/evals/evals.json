@@ -1,6 +1,6 @@
 {
   "skill_name": "universal-ai-video-production",
-  "version": "1.0.3",
+  "version": "1.2.0",
   "evals": [
     {
       "id": 1,
@@ -132,6 +132,108 @@
         "Does not falsely claim success",
         "Preserves user files",
         "Reports exact blocker"
+      ]
+    },
+    {
+      "id": 13,
+      "prompt": "I want live cinematic shots of a person walking and exercising. You only have a collection of AI stills and a voiceover.",
+      "expected_output": "Distinguish animated stills from real subject motion; use permitted video generation or footage where available, else deliver an honest motion-illustration draft with missing footage flagged. Preserve narration timing.",
+      "assertions": [
+        "No still falsely labelled native footage",
+        "Actual asset motion categories recorded",
+        "Moving subject requirement remains explicit"
+      ]
+    },
+    {
+      "id": 14,
+      "prompt": "Here is my Bengali narration and SRT. Make highlighted words change color at exactly the spoken word.",
+      "expected_output": "Use measured word anchors when available, align to actual audio, avoid guessed karaoke timing, use phrase-level highlights otherwise and proof Bengali clusters in final renderer.",
+      "assertions": [
+        "Word timing provenance recorded",
+        "Phrase fallback if word alignment missing",
+        "Bengali glyph shaping checked"
+      ]
+    },
+    {
+      "id": 15,
+      "prompt": "Make this 9:16 ad from a 173.087-second narration and keep audio unchanged.",
+      "expected_output": "Use ceil(audio seconds × FPS), contiguous absolute frame ranges, explain tail, verify decoded frame count, duration, SRT range, and actual listening/visual checks.",
+      "assertions": [
+        "Original narration not stretched or clipped",
+        "Frame interval plan validates",
+        "Caption structure checked",
+        "Technical QA separated from audition"
+      ]
+    },
+    {
+      "id": 16,
+      "prompt": "I have a set of original shots and narration, FFmpeg installed, but no sophisticated video editor; render the video.",
+      "expected_output": "When cut assembly satisfies the brief, use the fallback renderer with local assets and verify frame counts; precompose necessary graphics with another renderer. Clearly state omitted graphics, SRT burn-in and native motion limitations.",
+      "assertions": [
+        "Real rendered MP4 when compatible assets exist",
+        "Source project retained",
+        "No unsupported effects falsely claimed"
+      ]
+    },
+    {
+      "id": 17,
+      "prompt": "My QA report says PASS but the final video has a corrupt frame and a missing audio stream. Recheck.",
+      "expected_output": "Run strict decode and stream presence checks, report failed or unavailable checks honestly, do not pass a critically defective export; preserve prior file and rerender or report blocked.",
+      "assertions": [
+        "Failed scan is not PASS",
+        "Missing required audio is an error",
+        "Final delivered file is verified"
+      ]
+    },
+    {
+      "id": 18,
+      "prompt": "The timeline has an overlap, a caption runs past the end, and a title reveals 500 ms before its claimed narration anchor. Fix the timing before rendering.",
+      "expected_output": "Use frame and SRT validators, resolve overlaps/out-of-bounds, evaluate anchor deviation as a review candidate, document intentional anticipatory edit or fix, and regenerate final QA.",
+      "assertions": [
+        "Corrects structural errors before render",
+        "Retests caption timing",
+        "Does not claim actual semantic sync from offsets alone"
+      ]
+    },
+    {
+      "id": 19,
+      "prompt": "Make a realistic documentary scene about a real event from generated video and source notes.",
+      "expected_output": "Prefer verified footage for evidence, clearly mark generated reconstruction/illustration, check subject continuity and avoid fake labels; use motion appropriate to factual storytelling.",
+      "assertions": [
+        "Generated reconstruction disclosed",
+        "No fake evidence",
+        "Factual verification and shot QA"
+      ]
+    },
+    {
+      "id": 20,
+      "prompt": "Animate a motion graphic with Bengali text and dense numerical labels for mobile viewing.",
+      "expected_output": "Proof longest bilingual text in final renderer, use phrase-level motion and stable readable holds, verify chart facts/labels, inspect caption lanes and mobile samples.",
+      "assertions": [
+        "Checks Bengali conjuncts and clipping",
+        "Intentional motion hierarchy",
+        "Readability and data accuracy checked"
+      ]
+    },
+    {
+      "id": 21,
+      "prompt": "বাংলা Word টিউটোরিয়াল। ৩৮ সেকেন্ড, ৪৬.৫৫ সেকেন্ডের অডিও অপরিবর্তিত রাখুন। আসল Word দেখান।",
+      "expected_output": "Select Bengali tutorial style, request duration decision and source capture before an authentic final.",
+      "assertions": [
+        "Report 8.55 seconds difference",
+        "Show the exact input and actual result",
+        "Do not publish a simulated replacement or placeholder"
+      ]
+    },
+    {
+      "id": 22,
+      "prompt": "Make a code-animated rainy forest pond film with dusk lighting.",
+      "expected_output": "Direct the film and render a short motion test with the available modules.",
+      "assertions": [
+        "Load Film Director and Rain",
+        "Select Scenes or Weather only if the shot needs them",
+        "Keep overlapping engine paths isolated",
+        "Report actual renderer and exported frames"
       ]
     }
   ]
